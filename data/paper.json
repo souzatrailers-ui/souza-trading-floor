@@ -2,15 +2,15 @@
  "source": "souza-algo paper trader",
  "mode": "papel",
  "currency": "USD",
- "last_run": "2026-12-03T09:25:00+00:00",
+ "last_run": "2026-12-03T11:17:00+00:00",
  "account": {
   "currency": "USD",
   "start_balance": 1000.0,
   "balance": 1071.393698,
-  "equity": 1093.296216,
-  "unrealized_pnl": 21.902518,
-  "pnl": 93.296216,
-  "pnl_pct": 9.329622,
+  "equity": 1104.779615,
+  "unrealized_pnl": 33.385917,
+  "pnl": 104.779615,
+  "pnl_pct": 10.477961,
   "trades_closed": 12,
   "wins": 7,
   "win_rate": 58.333333,
@@ -24,16 +24,16 @@
    "roll_exp": 0.806441,
    "roll_n": 30,
    "source": "sombra+papel(3)",
-   "updated": "2026-12-03T09:25:41.778895+00:00"
+   "updated": "2026-12-03T11:17:21.869323+00:00"
   },
   {
    "name": "TR_DONCHIAN",
    "enabled": true,
    "tier": "observação",
-   "roll_exp": 0.418577,
+   "roll_exp": 0.41884,
    "roll_n": 30,
    "source": "sombra+papel(9)",
-   "updated": "2026-12-03T09:25:41.553366+00:00"
+   "updated": "2026-12-03T11:17:21.658935+00:00"
   }
  ],
  "positions": [
@@ -48,9 +48,9 @@
    "stop": 58458.520906,
    "target": 50205.375602,
    "risk_usd": 5.0,
-   "last_price": 55902.53,
-   "price_ts": "2026-12-03T08:00:00+00:00",
-   "unrealized_pnl": 2.742475,
+   "last_price": 52929.2,
+   "price_ts": "2026-12-03T10:00:00+00:00",
+   "unrealized_pnl": 11.749132,
    "opened_at": "2026-12-03T06:00:00+00:00",
    "max_exit_at": "2026-12-23T05:00:00+00:00",
    "closed_at": null,
@@ -71,9 +71,9 @@
    "stop": 0.314817,
    "target": 0.248552,
    "risk_usd": 5.0,
-   "last_price": 0.2886,
-   "price_ts": "2026-12-03T08:00:00+00:00",
-   "unrealized_pnl": 2.912803,
+   "last_price": 0.2868,
+   "price_ts": "2026-12-03T10:00:00+00:00",
+   "unrealized_pnl": 3.456078,
    "opened_at": "2026-11-30T00:00:00+00:00",
    "max_exit_at": "2026-12-29T00:00:00+00:00",
    "closed_at": null,
@@ -94,9 +94,9 @@
    "stop": 300.627172,
    "target": 96.419084,
    "risk_usd": 5.0,
-   "last_price": 202.2,
-   "price_ts": "2026-12-03T08:00:00+00:00",
-   "unrealized_pnl": 4.63989,
+   "last_price": 196.7,
+   "price_ts": "2026-12-03T10:00:00+00:00",
+   "unrealized_pnl": 5.178556,
    "opened_at": "2026-11-08T00:00:00+00:00",
    "max_exit_at": "2026-12-07T00:00:00+00:00",
    "closed_at": null,
@@ -117,9 +117,9 @@
    "stop": 0.082953,
    "target": 0.035678,
    "risk_usd": 5.0,
-   "last_price": 0.05596,
-   "price_ts": "2026-12-03T08:00:00+00:00",
-   "unrealized_pnl": 6.419678,
+   "last_price": 0.05418,
+   "price_ts": "2026-12-03T10:00:00+00:00",
+   "unrealized_pnl": 7.172724,
    "opened_at": "2026-11-06T00:00:00+00:00",
    "max_exit_at": "2026-12-05T00:00:00+00:00",
    "closed_at": null,
@@ -140,9 +140,9 @@
    "stop": 0.218986,
    "target": 0.06628,
    "risk_usd": 5.0,
-   "last_price": 0.1412,
-   "price_ts": "2026-12-03T08:00:00+00:00",
-   "unrealized_pnl": 5.187672,
+   "last_price": 0.1363,
+   "price_ts": "2026-12-03T10:00:00+00:00",
+   "unrealized_pnl": 5.829427,
    "opened_at": "2026-11-06T00:00:00+00:00",
    "max_exit_at": "2026-12-05T00:00:00+00:00",
    "closed_at": null,
@@ -446,6 +446,16 @@
  "trades_total": 12,
  "events": [
   {
+   "ts": "2026-12-03T11:17:21.458592+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: TR_DONCHIAN FILUSDT SHORT alvo R=+3.96 — Veto/rejeição custou +3,96R em TR_DONCHIAN: revisar o critério Risco"
+  },
+  {
+   "ts": "2026-12-03T11:17:21.371399+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: TR_DONCHIAN DOTUSDT SHORT alvo R=+3.96 — Veto/rejeição custou +3,96R em TR_DONCHIAN: revisar o critério Risco"
+  },
+  {
    "ts": "2026-12-03T06:49:55.622988+00:00",
    "kind": "APROVADOR",
    "msg": "REJEITOU TR_DONCHIAN ETCUSDT SHORT · score 70 — VETO: 4 posições correlacionadas (corr>0,8) na mesma direção; Exposição 4 correlac. (0/10); Risco folga 1,70% (8/15)"
@@ -734,16 +744,6 @@
    "ts": "2026-11-22T13:17:36.877098+00:00",
    "kind": "SOMBRA",
    "msg": "sombra: TR_DONCHIAN FILUSDT SHORT stop R=-1.04 — Veto/rejeição acertou em TR_DONCHIAN: evitou 1,04R"
-  },
-  {
-   "ts": "2026-11-22T13:17:36.851021+00:00",
-   "kind": "SOMBRA",
-   "msg": "sombra: TR_DONCHIAN DOGEUSDT SHORT stop R=-1.05 — Veto/rejeição acertou em TR_DONCHIAN: evitou 1,05R"
-  },
-  {
-   "ts": "2026-11-22T13:17:36.822435+00:00",
-   "kind": "SOMBRA",
-   "msg": "sombra: TR_DONCHIAN NEARUSDT SHORT stop R=-1.04 — Veto/rejeição acertou em TR_DONCHIAN: evitou 1,04R"
   }
  ],
  "equity_curve": [
@@ -785,7 +785,7 @@
   ]
  ],
  "equity_last": [
-  "2026-12-03T09:25:00+00:00",
+  "2026-12-03T11:17:00+00:00",
   1071.393698
  ],
  "approver": {
@@ -1575,8 +1575,8 @@
  "lessons": {
   "schema": "brain.lesson.v1",
   "window_days": 7,
-  "paper_total": 42,
-  "shadow_total": 224,
+  "paper_total": 43,
+  "shadow_total": 227,
   "weekly": [
    {
     "lesson_code": "py.learn.lesson.win_time",
@@ -1643,6 +1643,26 @@
       "side": "SHORT"
      }
     }
+   },
+   {
+    "lesson_code": "py.learn.lesson.with_trend",
+    "strategy": "TR_DONCHIAN+F",
+    "side": "SHORT",
+    "count": 1,
+    "avg_R": 3.961,
+    "win_rate": 100.0,
+    "top_symbols": [
+     "DOTUSDT"
+    ],
+    "lesson_pt": "SHORT a favor do BTC e do gráfico funcionou em TR_DONCHIAN+F: manter o filtro de tendência",
+    "lesson_en": "SHORT with the BTC and chart trend worked in TR_DONCHIAN+F: keep the trend filter",
+    "code": {
+     "key": "py.learn.lesson.with_trend",
+     "params": {
+      "strategy": "TR_DONCHIAN+F",
+      "side": "SHORT"
+     }
+    }
    }
   ],
   "weekly_shadow": [
@@ -1704,19 +1724,20 @@
     "lesson_code": "py.learn.lesson.shadow_cost",
     "strategy": "TR_DONCHIAN+F",
     "side": null,
-    "count": 1,
-    "avg_R": 2.378,
+    "count": 2,
+    "avg_R": 3.169,
     "win_rate": 100.0,
     "top_symbols": [
-     "XRPUSDT"
+     "XRPUSDT",
+     "FILUSDT"
     ],
-    "lesson_pt": "Veto/rejeição custou +2,38R em TR_DONCHIAN+F: revisar o critério Exposição",
-    "lesson_en": "Veto/rejection cost +2.38R in TR_DONCHIAN+F: review the Exposure criterion",
+    "lesson_pt": "Veto/rejeição custou +3,17R em TR_DONCHIAN+F: revisar o critério Exposição",
+    "lesson_en": "Veto/rejection cost +3.17R in TR_DONCHIAN+F: review the Exposure criterion",
     "code": {
      "key": "py.learn.lesson.shadow_cost",
      "params": {
       "r": {
-       "n": 2.38,
+       "n": 3.17,
        "d": 2,
        "sign": false
       },
@@ -1725,6 +1746,36 @@
        "params": {}
       },
       "strategy": "TR_DONCHIAN+F",
+      "side": "SHORT"
+     }
+    }
+   },
+   {
+    "lesson_code": "py.learn.lesson.shadow_cost",
+    "strategy": "TR_DONCHIAN",
+    "side": null,
+    "count": 2,
+    "avg_R": 3.96,
+    "win_rate": 100.0,
+    "top_symbols": [
+     "DOTUSDT",
+     "FILUSDT"
+    ],
+    "lesson_pt": "Veto/rejeição custou +3,96R em TR_DONCHIAN: revisar o critério Risco",
+    "lesson_en": "Veto/rejection cost +3.96R in TR_DONCHIAN: review the Risk criterion",
+    "code": {
+     "key": "py.learn.lesson.shadow_cost",
+     "params": {
+      "r": {
+       "n": 3.96,
+       "d": 2,
+       "sign": false
+      },
+      "crit": {
+       "key": "ap.part.risco",
+       "params": {}
+      },
+      "strategy": "TR_DONCHIAN",
       "side": "SHORT"
      }
     }
@@ -2392,16 +2443,16 @@
     "filtered": {
      "name": "TR_DONCHIAN+F",
      "account": "ab-filtered",
-     "trades": 13,
-     "wins": 5,
-     "win_rate": 38.5,
-     "net_R": 11.043,
-     "avg_R": 0.849,
-     "pnl": 34.51,
-     "equity": 1034.51,
-     "open_positions": 1,
+     "trades": 14,
+     "wins": 6,
+     "win_rate": 42.9,
+     "net_R": 15.004,
+     "avg_R": 1.072,
+     "pnl": 44.42,
+     "equity": 1044.42,
+     "open_positions": 0,
      "demo_ready": false,
-     "demo_progress": "13/30",
+     "demo_progress": "14/30",
      "filter_actions": {
       "full": 52,
       "half_vol": 121,
@@ -2412,7 +2463,7 @@
       "REJEITADO": 107
      }
     },
-    "delta_net_R": 0.938
+    "delta_net_R": 4.899
    }
   ],
   "variants": [
@@ -2475,16 +2526,16 @@
    {
     "name": "TR_DONCHIAN+F",
     "account": "ab-filtered",
-    "trades": 13,
-    "wins": 5,
-    "win_rate": 38.5,
-    "net_R": 11.043,
-    "avg_R": 0.849,
-    "pnl": 34.51,
-    "equity": 1034.51,
+    "trades": 14,
+    "wins": 6,
+    "win_rate": 42.9,
+    "net_R": 15.004,
+    "avg_R": 1.072,
+    "pnl": 44.42,
+    "equity": 1044.42,
     "open_positions": 0,
     "demo_ready": false,
-    "demo_progress": "13/30"
+    "demo_progress": "14/30"
    },
    {
     "name": "TF_CLENOW_XAUUSD_H1",
@@ -2610,10 +2661,10 @@
      "side": "LONG",
      "entry_ts": "2026-12-03 03:00:00+00:00",
      "entry": 3650.32651,
-     "stop": 3595.864917,
+     "stop": 3647.940067,
      "qty": 0.160346
     },
-    "last_bar_ts": "2026-12-03 08:00:00+00:00",
+    "last_bar_ts": "2026-12-03 10:00:00+00:00",
     "demo_ready": false,
     "demo_progress": "12/30",
     "demo_rule_pt": "demo_ready = verdadeiro só com >= 30 trades de papel FECHADOS e R líquido total (após custos) > 0. Informativo: nada se conecta a conta demo ou corretora."
@@ -2718,13 +2769,13 @@
     "db": "paper_ab.db",
     "currency": "USD",
     "start_balance": 1000.0,
-    "balance": 1046.578064,
-    "equity": 1046.578064,
-    "realised_pnl": 46.578064,
-    "open_risk_usd": 27.364863,
-    "open_positions": 7,
-    "trades_closed": 17,
-    "as_of": "2026-12-03T09:25:00+00:00",
+    "balance": 1056.480199,
+    "equity": 1056.480199,
+    "realised_pnl": 56.480199,
+    "open_risk_usd": 24.864863,
+    "open_positions": 6,
+    "trades_closed": 18,
+    "as_of": "2026-12-03T11:17:00+00:00",
     "by_strategy": [
      {
       "strategy": "SW_BREAKOUT+F",
@@ -2742,10 +2793,10 @@
      },
      {
       "strategy": "TR_DONCHIAN+F",
-      "trades_closed": 13,
-      "realised_pnl": 34.513315,
-      "open_positions": 1,
-      "open_risk_usd": 2.5
+      "trades_closed": 14,
+      "realised_pnl": 44.41545,
+      "open_positions": 0,
+      "open_risk_usd": 0.0
      }
     ]
    },
@@ -2760,7 +2811,7 @@
     "open_risk_usd": 20.0,
     "open_positions": 2,
     "trades_closed": 13,
-    "as_of": "2026-12-03T09:25:00+00:00",
+    "as_of": "2026-12-03T11:17:00+00:00",
     "by_strategy": [
      {
       "strategy": "TF_CLENOW_NAS100_D1",
@@ -2800,7 +2851,7 @@
    "open_risk_usd": 25.0,
    "open_positions": 5,
    "trades_closed": 12,
-   "as_of": "2026-12-03T09:25:00+00:00",
+   "as_of": "2026-12-03T11:17:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT",
@@ -2823,13 +2874,13 @@
    "db": "paper_ab.db",
    "currency": "USD",
    "start_balance": 1000.0,
-   "balance": 1046.578064,
-   "equity": 1046.578064,
-   "realised_pnl": 46.578064,
-   "open_risk_usd": 27.364863,
-   "open_positions": 7,
-   "trades_closed": 17,
-   "as_of": "2026-12-03T09:25:00+00:00",
+   "balance": 1056.480199,
+   "equity": 1056.480199,
+   "realised_pnl": 56.480199,
+   "open_risk_usd": 24.864863,
+   "open_positions": 6,
+   "trades_closed": 18,
+   "as_of": "2026-12-03T11:17:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT+F",
@@ -2847,10 +2898,10 @@
     },
     {
      "strategy": "TR_DONCHIAN+F",
-     "trades_closed": 13,
-     "realised_pnl": 34.513315,
-     "open_positions": 1,
-     "open_risk_usd": 2.5
+     "trades_closed": 14,
+     "realised_pnl": 44.41545,
+     "open_positions": 0,
+     "open_risk_usd": 0.0
     }
    ]
   },
@@ -2865,7 +2916,7 @@
    "open_risk_usd": 20.0,
    "open_positions": 2,
    "trades_closed": 13,
-   "as_of": "2026-12-03T09:25:00+00:00",
+   "as_of": "2026-12-03T11:17:00+00:00",
    "by_strategy": [
     {
      "strategy": "TF_CLENOW_NAS100_D1",
@@ -2927,9 +2978,9 @@
    },
    {
     "month": "2026-12",
-    "return_pct": 1.360004,
-    "pnl_usd": 14.042522,
-    "trades": 3
+    "return_pct": 2.319015,
+    "pnl_usd": 23.944656,
+    "trades": 4
    }
   ],
   "clenow-paper": [
@@ -2954,6 +3005,28 @@
   ]
  },
  "all_trades": [
+  {
+   "id": "ab-filtered:18",
+   "account": "ab-filtered",
+   "status": "closed",
+   "strategy": "TR_DONCHIAN+F",
+   "symbol": "DOTUSDT",
+   "tf": "1h",
+   "side": "VENDA",
+   "dir": -1,
+   "opened_at": "2026-11-14T17:00:00+00:00",
+   "closed_at": "2026-12-03T09:00:00+00:00",
+   "entry": 0.748626,
+   "stop": 0.783327,
+   "stop_derived": true,
+   "exit": 0.609818,
+   "qty": 72.042195,
+   "risk_usd": 2.5,
+   "R": 3.960854,
+   "pnl_usd": 9.902135,
+   "fees_usd": 0.097865,
+   "reason": "alvo"
+  },
   {
    "id": "main:open:8",
    "account": "main",
@@ -2988,7 +3061,7 @@
    "opened_at": "2026-12-03T03:00:00+00:00",
    "closed_at": null,
    "entry": 3650.32651,
-   "stop": 3595.864917,
+   "stop": 3647.940067,
    "stop_derived": false,
    "exit": null,
    "qty": 0.160346,
@@ -3547,28 +3620,6 @@
    "pnl_usd": -2.587452,
    "fees_usd": 0.069465,
    "reason": "stop"
-  },
-  {
-   "id": "ab-filtered:open:12",
-   "account": "ab-filtered",
-   "status": "open",
-   "strategy": "TR_DONCHIAN+F",
-   "symbol": "DOTUSDT",
-   "tf": "1h",
-   "side": "VENDA",
-   "dir": -1,
-   "opened_at": "2026-11-14T17:00:00+00:00",
-   "closed_at": null,
-   "entry": 0.748626,
-   "stop": 0.783327,
-   "stop_derived": false,
-   "exit": null,
-   "qty": 72.042195,
-   "risk_usd": 2.5,
-   "R": null,
-   "pnl_usd": null,
-   "fees_usd": null,
-   "reason": null
   },
   {
    "id": "main:4",
@@ -4187,5 +4238,5 @@
    "reason": "stop"
   }
  ],
- "generated_at": "2026-12-03T09:25:42+00:00"
+ "generated_at": "2026-12-03T11:17:23+00:00"
 }
