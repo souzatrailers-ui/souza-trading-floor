@@ -2,15 +2,15 @@
  "source": "souza-algo paper trader",
  "mode": "papel",
  "currency": "USD",
- "last_run": "2026-12-05T12:30:00+00:00",
+ "last_run": "2026-12-05T13:32:00+00:00",
  "account": {
   "currency": "USD",
   "start_balance": 1000.0,
   "balance": 1085.862281,
-  "equity": 1155.142815,
-  "unrealized_pnl": 69.280534,
-  "pnl": 155.142815,
-  "pnl_pct": 15.514282,
+  "equity": 1169.761014,
+  "unrealized_pnl": 83.898733,
+  "pnl": 169.761014,
+  "pnl_pct": 16.976101,
   "trades_closed": 14,
   "wins": 8,
   "win_rate": 57.142857,
@@ -24,7 +24,7 @@
    "roll_exp": 0.806441,
    "roll_n": 30,
    "source": "sombra+papel(3)",
-   "updated": "2026-12-05T12:30:43.987613+00:00"
+   "updated": "2026-12-05T13:32:53.423155+00:00"
   },
   {
    "name": "TR_DONCHIAN",
@@ -33,7 +33,7 @@
    "roll_exp": 1.106009,
    "roll_n": 30,
    "source": "sombra+papel(11)",
-   "updated": "2026-12-05T12:30:43.642060+00:00"
+   "updated": "2026-12-05T13:32:53.189352+00:00"
   }
  ],
  "positions": [
@@ -48,9 +48,9 @@
    "stop": 3.115996,
    "target": 1.014275,
    "risk_usd": 5.0,
-   "last_price": 2.711,
-   "price_ts": "2026-12-05T11:00:00+00:00",
-   "unrealized_pnl": -0.182571,
+   "last_price": 2.565,
+   "price_ts": "2026-12-05T12:00:00+00:00",
+   "unrealized_pnl": 1.554101,
    "opened_at": "2026-12-05T02:00:00+00:00",
    "max_exit_at": "2026-12-25T01:00:00+00:00",
    "closed_at": null,
@@ -71,9 +71,9 @@
    "stop": 0.625311,
    "target": 0.407301,
    "risk_usd": 5.0,
-   "last_price": 0.496,
-   "price_ts": "2026-12-05T11:00:00+00:00",
-   "unrealized_pnl": 9.828576,
+   "last_price": 0.471,
+   "price_ts": "2026-12-05T12:00:00+00:00",
+   "unrealized_pnl": 12.695421,
    "opened_at": "2026-12-04T18:00:00+00:00",
    "max_exit_at": "2026-12-24T17:00:00+00:00",
    "closed_at": null,
@@ -94,9 +94,9 @@
    "stop": 4.457182,
    "target": 2.915896,
    "risk_usd": 5.0,
-   "last_price": 3.773,
-   "price_ts": "2026-12-05T11:00:00+00:00",
-   "unrealized_pnl": 6.097579,
+   "last_price": 3.562,
+   "price_ts": "2026-12-05T12:00:00+00:00",
+   "unrealized_pnl": 9.520047,
    "opened_at": "2026-12-04T16:00:00+00:00",
    "max_exit_at": "2026-12-24T15:00:00+00:00",
    "closed_at": null,
@@ -117,9 +117,9 @@
    "stop": 54040.257523,
    "target": 36836.707758,
    "risk_usd": 5.0,
-   "last_price": 43469.83,
-   "price_ts": "2026-12-05T11:00:00+00:00",
-   "unrealized_pnl": 10.360823,
+   "last_price": 41328.11,
+   "price_ts": "2026-12-05T12:00:00+00:00",
+   "unrealized_pnl": 13.473146,
    "opened_at": "2026-12-04T08:00:00+00:00",
    "max_exit_at": "2026-12-24T07:00:00+00:00",
    "closed_at": null,
@@ -140,9 +140,9 @@
    "stop": 1.351226,
    "target": 0.408091,
    "risk_usd": 5.0,
-   "last_price": 0.96,
-   "price_ts": "2026-12-05T11:00:00+00:00",
-   "unrealized_pnl": 3.296286,
+   "last_price": 0.922,
+   "price_ts": "2026-12-05T12:00:00+00:00",
+   "unrealized_pnl": 4.102109,
    "opened_at": "2026-12-04T00:00:00+00:00",
    "max_exit_at": "2027-01-02T00:00:00+00:00",
    "closed_at": null,
@@ -163,9 +163,9 @@
    "stop": 0.314817,
    "target": 0.248552,
    "risk_usd": 5.0,
-   "last_price": 0.2581,
-   "price_ts": "2026-12-05T11:00:00+00:00",
-   "unrealized_pnl": 12.118307,
+   "last_price": 0.2573,
+   "price_ts": "2026-12-05T12:00:00+00:00",
+   "unrealized_pnl": 12.359763,
    "opened_at": "2026-11-30T00:00:00+00:00",
    "max_exit_at": "2026-12-29T00:00:00+00:00",
    "closed_at": null,
@@ -186,9 +186,9 @@
    "stop": 300.627172,
    "target": 96.419084,
    "risk_usd": 5.0,
-   "last_price": 161.8,
-   "price_ts": "2026-12-05T11:00:00+00:00",
-   "unrealized_pnl": 8.596638,
+   "last_price": 153.1,
+   "price_ts": "2026-12-05T12:00:00+00:00",
+   "unrealized_pnl": 9.44871,
    "opened_at": "2026-11-08T00:00:00+00:00",
    "max_exit_at": "2026-12-07T00:00:00+00:00",
    "closed_at": null,
@@ -209,9 +209,9 @@
    "stop": 0.082953,
    "target": 0.035678,
    "risk_usd": 5.0,
-   "last_price": 0.04469,
-   "price_ts": "2026-12-05T11:00:00+00:00",
-   "unrealized_pnl": 11.187557,
+   "last_price": 0.04244,
+   "price_ts": "2026-12-05T12:00:00+00:00",
+   "unrealized_pnl": 12.13944,
    "opened_at": "2026-11-06T00:00:00+00:00",
    "max_exit_at": "2026-12-05T00:00:00+00:00",
    "closed_at": null,
@@ -232,9 +232,9 @@
    "stop": 0.218986,
    "target": 0.06628,
    "risk_usd": 5.0,
-   "last_price": 0.1199,
-   "price_ts": "2026-12-05T11:00:00+00:00",
-   "unrealized_pnl": 7.977339,
+   "last_price": 0.1151,
+   "price_ts": "2026-12-05T12:00:00+00:00",
+   "unrealized_pnl": 8.605996,
    "opened_at": "2026-11-06T00:00:00+00:00",
    "max_exit_at": "2026-12-05T00:00:00+00:00",
    "closed_at": null,
@@ -586,6 +586,46 @@
  "trades_total": 14,
  "events": [
   {
+   "ts": "2026-12-05T13:18:05.801282+00:00",
+   "kind": "APROVADOR",
+   "msg": "REJEITOU TR_DONCHIAN ETCUSDT SHORT · score 64 — VETO: piso 4,5%: somaria 4,60%; VETO: 7 posições correlacionadas (corr>0,8) na mesma direção; Risco folga 0,00% (0/15)"
+  },
+  {
+   "ts": "2026-12-05T13:18:05.801232+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: TR_DONCHIAN ETCUSDT SHORT (vetada, score 64) — sem ordem"
+  },
+  {
+   "ts": "2026-12-05T13:18:05.738415+00:00",
+   "kind": "APROVADOR",
+   "msg": "REJEITOU TR_DONCHIAN BCHUSDT SHORT · score 64 — VETO: piso 4,5%: somaria 4,60%; VETO: já existe posição em BCHUSDT; VETO: 3 posições correlacionadas (corr>0,8) na mesma direção"
+  },
+  {
+   "ts": "2026-12-05T13:18:05.738382+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: TR_DONCHIAN BCHUSDT SHORT (vetada, score 64) — sem ordem"
+  },
+  {
+   "ts": "2026-12-05T13:18:05.665099+00:00",
+   "kind": "APROVADOR",
+   "msg": "REJEITOU TR_DONCHIAN DOGEUSDT SHORT · score 64 — VETO: piso 4,5%: somaria 4,60%; VETO: já existe posição em DOGEUSDT; VETO: 6 posições correlacionadas (corr>0,8) na mesma direção"
+  },
+  {
+   "ts": "2026-12-05T13:18:05.665059+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: TR_DONCHIAN DOGEUSDT SHORT (vetada, score 64) — sem ordem"
+  },
+  {
+   "ts": "2026-12-05T13:18:05.600539+00:00",
+   "kind": "APROVADOR",
+   "msg": "REJEITOU TR_DONCHIAN ETHUSDT SHORT · score 64 — VETO: piso 4,5%: somaria 4,60%; VETO: 6 posições correlacionadas (corr>0,8) na mesma direção; Risco folga 0,00% (0/15)"
+  },
+  {
+   "ts": "2026-12-05T13:18:05.600329+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: TR_DONCHIAN ETHUSDT SHORT (vetada, score 64) — sem ordem"
+  },
+  {
    "ts": "2026-12-05T06:51:42.254713+00:00",
    "kind": "SOMBRA",
    "msg": "sombra: TR_DONCHIAN TRXUSDT SHORT alvo R=+3.90 — Veto/rejeição custou +3,90R em TR_DONCHIAN: revisar o critério Risco"
@@ -844,46 +884,6 @@
    "ts": "2026-12-04T23:07:10.016654+00:00",
    "kind": "APROVADOR",
    "msg": "REJEITOU TR_DONCHIAN AVAXUSDT SHORT · score 67 — VETO: 5 posições correlacionadas (corr>0,8) na mesma direção; Exposição 5 correlac. (0/10); Risco folga 0,36% (2/15)"
-  },
-  {
-   "ts": "2026-12-04T23:07:10.016623+00:00",
-   "kind": "SOMBRA",
-   "msg": "sombra: TR_DONCHIAN AVAXUSDT SHORT (vetada, score 67) — sem ordem"
-  },
-  {
-   "ts": "2026-12-04T23:07:09.968490+00:00",
-   "kind": "APROVADOR",
-   "msg": "REJEITOU TR_DONCHIAN ADAUSDT SHORT · score 67 — VETO: já existe posição em ADAUSDT; VETO: 6 posições correlacionadas (corr>0,8) na mesma direção; Exposição 6 correlac. (0/10)"
-  },
-  {
-   "ts": "2026-12-04T23:07:09.968458+00:00",
-   "kind": "SOMBRA",
-   "msg": "sombra: TR_DONCHIAN ADAUSDT SHORT (vetada, score 67) — sem ordem"
-  },
-  {
-   "ts": "2026-12-04T23:07:09.924192+00:00",
-   "kind": "APROVADOR",
-   "msg": "REJEITOU TR_DONCHIAN DOGEUSDT SHORT · score 67 — VETO: já existe posição em DOGEUSDT; VETO: 6 posições correlacionadas (corr>0,8) na mesma direção; Exposição 6 correlac. (0/10)"
-  },
-  {
-   "ts": "2026-12-04T23:07:09.924152+00:00",
-   "kind": "SOMBRA",
-   "msg": "sombra: TR_DONCHIAN DOGEUSDT SHORT (vetada, score 67) — sem ordem"
-  },
-  {
-   "ts": "2026-12-04T23:07:09.877695+00:00",
-   "kind": "APROVADOR",
-   "msg": "REJEITOU TR_DONCHIAN XRPUSDT SHORT · score 67 — VETO: 5 posições correlacionadas (corr>0,8) na mesma direção; Exposição 5 correlac. (0/10); Risco folga 0,36% (2/15)"
-  },
-  {
-   "ts": "2026-12-04T23:07:09.877655+00:00",
-   "kind": "SOMBRA",
-   "msg": "sombra: TR_DONCHIAN XRPUSDT SHORT (vetada, score 67) — sem ordem"
-  },
-  {
-   "ts": "2026-12-04T23:07:09.826674+00:00",
-   "kind": "APROVADOR",
-   "msg": "REJEITOU TR_DONCHIAN SOLUSDT SHORT · score 67 — VETO: 6 posições correlacionadas (corr>0,8) na mesma direção; Exposição 6 correlac. (0/10); Risco folga 0,36% (2/15)"
   }
  ],
  "equity_curve": [
@@ -933,7 +933,7 @@
   ]
  ],
  "equity_last": [
-  "2026-12-05T12:30:00+00:00",
+  "2026-12-05T13:32:00+00:00",
   1085.862281
  ],
  "approver": {
@@ -956,8 +956,84 @@
   ],
   "kill_switch": false,
   "approved": 23,
-  "rejected": 252,
+  "rejected": 256,
   "decisions": [
+   {
+    "ts": "2026-12-05T13:18:05.800977+00:00",
+    "strategy": "TR_DONCHIAN",
+    "symbol": "ETCUSDT",
+    "tf": "1h",
+    "side": "VENDA",
+    "signal_ts": "2026-12-05T12:00:00+00:00",
+    "score": 64,
+    "decision": "REJEITADO",
+    "size_mult": 0.0,
+    "reasons": [
+     "VETO: piso 4,5%: somaria 4,60%",
+     "VETO: 7 posições correlacionadas (corr>0,8) na mesma direção",
+     "Risco folga 0,00% (0/15)",
+     "Exposição 7 correlac. (0/10)",
+     "R:R 1:4,0 (15/15)",
+     "Lições similares: Alta volatilidade: reduzir tamanho ou esperar regime normal em TR_DONCHIAN; Veto/rejeição acertou em TR_DONCHIAN: evitou 1,05R"
+    ]
+   },
+   {
+    "ts": "2026-12-05T13:18:05.738041+00:00",
+    "strategy": "TR_DONCHIAN",
+    "symbol": "BCHUSDT",
+    "tf": "1h",
+    "side": "VENDA",
+    "signal_ts": "2026-12-05T12:00:00+00:00",
+    "score": 64,
+    "decision": "REJEITADO",
+    "size_mult": 0.0,
+    "reasons": [
+     "VETO: piso 4,5%: somaria 4,60%",
+     "VETO: já existe posição em BCHUSDT",
+     "VETO: 3 posições correlacionadas (corr>0,8) na mesma direção",
+     "Risco folga 0,00% (0/15)",
+     "Exposição 3 correlac. (0/10)",
+     "R:R 1:4,0 (15/15)"
+    ]
+   },
+   {
+    "ts": "2026-12-05T13:18:05.664663+00:00",
+    "strategy": "TR_DONCHIAN",
+    "symbol": "DOGEUSDT",
+    "tf": "1h",
+    "side": "VENDA",
+    "signal_ts": "2026-12-05T12:00:00+00:00",
+    "score": 64,
+    "decision": "REJEITADO",
+    "size_mult": 0.0,
+    "reasons": [
+     "VETO: piso 4,5%: somaria 4,60%",
+     "VETO: já existe posição em DOGEUSDT",
+     "VETO: 6 posições correlacionadas (corr>0,8) na mesma direção",
+     "Risco folga 0,00% (0/15)",
+     "Exposição 6 correlac. (0/10)",
+     "R:R 1:4,0 (15/15)"
+    ]
+   },
+   {
+    "ts": "2026-12-05T13:18:05.599588+00:00",
+    "strategy": "TR_DONCHIAN",
+    "symbol": "ETHUSDT",
+    "tf": "1h",
+    "side": "VENDA",
+    "signal_ts": "2026-12-05T12:00:00+00:00",
+    "score": 64,
+    "decision": "REJEITADO",
+    "size_mult": 0.0,
+    "reasons": [
+     "VETO: piso 4,5%: somaria 4,60%",
+     "VETO: 6 posições correlacionadas (corr>0,8) na mesma direção",
+     "Risco folga 0,00% (0/15)",
+     "Exposição 6 correlac. (0/10)",
+     "R:R 1:4,0 (15/15)",
+     "Lições similares: Alta volatilidade: reduzir tamanho ou esperar regime normal em TR_DONCHIAN; Veto/rejeição acertou em TR_DONCHIAN: evitou 1,05R"
+    ]
+   },
    {
     "ts": "2026-12-05T05:25:14.156500+00:00",
     "strategy": "TR_DONCHIAN",
@@ -1640,82 +1716,6 @@
      "R:R 1:4,0 (15/15)",
      "Lições similares: Alta volatilidade: reduzir tamanho ou esperar regime normal em TR_DONCHIAN; Veto/rejeição acertou em TR_DONCHIAN: evitou 1,05R",
      "Cético/Notícias: não disponíveis no paper trader (não pontuados)"
-    ]
-   },
-   {
-    "ts": "2026-12-04T19:08:33.474541+00:00",
-    "strategy": "TR_DONCHIAN",
-    "symbol": "ETCUSDT",
-    "tf": "1h",
-    "side": "VENDA",
-    "signal_ts": "2026-12-04T18:00:00+00:00",
-    "score": 67,
-    "decision": "REJEITADO",
-    "size_mult": 0.0,
-    "reasons": [
-     "VETO: 6 posições correlacionadas (corr>0,8) na mesma direção",
-     "Exposição 6 correlac. (0/10)",
-     "Risco folga 0,36% (2/15)",
-     "R:R 1:4,0 (15/15)",
-     "Lições similares: Alta volatilidade: reduzir tamanho ou esperar regime normal em TR_DONCHIAN; Veto/rejeição acertou em TR_DONCHIAN: evitou 1,05R",
-     "Cético/Notícias: não disponíveis no paper trader (não pontuados)"
-    ]
-   },
-   {
-    "ts": "2026-12-04T19:08:33.379925+00:00",
-    "strategy": "TR_DONCHIAN",
-    "symbol": "LTCUSDT",
-    "tf": "1h",
-    "side": "VENDA",
-    "signal_ts": "2026-12-04T18:00:00+00:00",
-    "score": 67,
-    "decision": "REJEITADO",
-    "size_mult": 0.0,
-    "reasons": [
-     "VETO: 4 posições correlacionadas (corr>0,8) na mesma direção",
-     "Exposição 4 correlac. (0/10)",
-     "Risco folga 0,36% (2/15)",
-     "R:R 1:4,0 (15/15)",
-     "Lições similares: Alta volatilidade: reduzir tamanho ou esperar regime normal em TR_DONCHIAN; Veto/rejeição acertou em TR_DONCHIAN: evitou 1,05R",
-     "Cético/Notícias: não disponíveis no paper trader (não pontuados)"
-    ]
-   },
-   {
-    "ts": "2026-12-04T18:17:17.092288+00:00",
-    "strategy": "TR_DONCHIAN",
-    "symbol": "TRXUSDT",
-    "tf": "1h",
-    "side": "VENDA",
-    "signal_ts": "2026-12-04T17:00:00+00:00",
-    "score": 81,
-    "decision": "REJEITADO",
-    "size_mult": 0.0,
-    "reasons": [
-     "VETO: já existe posição em TRXUSDT",
-     "Risco folga 0,36% (2/15)",
-     "R:R 1:4,0 (15/15)",
-     "Gráfico a favor (15/15)",
-     "Lições similares: Alta volatilidade: reduzir tamanho ou esperar regime normal em TR_DONCHIAN; Veto/rejeição acertou em TR_DONCHIAN: evitou 1,05R",
-     "Cético/Notícias: não disponíveis no paper trader (não pontuados)"
-    ]
-   },
-   {
-    "ts": "2026-12-04T18:17:17.030478+00:00",
-    "strategy": "TR_DONCHIAN",
-    "symbol": "DOTUSDT",
-    "tf": "1h",
-    "side": "VENDA",
-    "signal_ts": "2026-12-04T17:00:00+00:00",
-    "score": 74,
-    "decision": "APROVADO",
-    "size_mult": 0.5,
-    "reasons": [
-     "score 74 ≥ limite 60",
-     "R:R 1:4,0 (15/15)",
-     "Gráfico a favor (15/15)",
-     "Tamanho 0,46% patrimônio (5/5)",
-     "tamanho ×0,5 (observação)",
-     "Lições similares: Alta volatilidade: reduzir tamanho ou esperar regime normal em TR_DONCHIAN; Veto/rejeição acertou em TR_DONCHIAN: evitou 1,05R"
     ]
    }
   ]
@@ -2806,12 +2806,12 @@
      "demo_progress": "14/30",
      "filter_actions": {
       "full": 53,
-      "half_vol": 165,
+      "half_vol": 171,
       "skip_btc": 3
      },
      "approver": {
       "APROVADO": 16,
-      "REJEITADO": 149
+      "REJEITADO": 154
      }
     },
     "delta_net_R": 2.005
@@ -3113,7 +3113,7 @@
     "demo_rule_pt": "demo_ready = verdadeiro só com >= 30 trades de papel FECHADOS e R líquido total (após custos) > 0. Informativo: nada se conecta a conta demo ou corretora."
    }
   ],
-  "activity": 412,
+  "activity": 418,
   "accounts": [
    {
     "account": "ab-filtered",
@@ -3126,7 +3126,7 @@
     "open_risk_usd": 29.975278,
     "open_positions": 9,
     "trades_closed": 19,
-    "as_of": "2026-12-05T12:30:00+00:00",
+    "as_of": "2026-12-05T13:32:00+00:00",
     "by_strategy": [
      {
       "strategy": "SW_BREAKOUT+F",
@@ -3162,7 +3162,7 @@
     "open_risk_usd": 20.0,
     "open_positions": 2,
     "trades_closed": 14,
-    "as_of": "2026-12-05T12:30:00+00:00",
+    "as_of": "2026-12-05T13:32:00+00:00",
     "by_strategy": [
      {
       "strategy": "TF_CLENOW_NAS100_D1",
@@ -3202,7 +3202,7 @@
    "open_risk_usd": 45.0,
    "open_positions": 9,
    "trades_closed": 14,
-   "as_of": "2026-12-05T12:30:00+00:00",
+   "as_of": "2026-12-05T13:32:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT",
@@ -3231,7 +3231,7 @@
    "open_risk_usd": 29.975278,
    "open_positions": 9,
    "trades_closed": 19,
-   "as_of": "2026-12-05T12:30:00+00:00",
+   "as_of": "2026-12-05T13:32:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT+F",
@@ -3267,7 +3267,7 @@
    "open_risk_usd": 20.0,
    "open_positions": 2,
    "trades_closed": 14,
-   "as_of": "2026-12-05T12:30:00+00:00",
+   "as_of": "2026-12-05T13:32:00+00:00",
    "by_strategy": [
     {
      "strategy": "TF_CLENOW_NAS100_D1",
@@ -4831,5 +4831,5 @@
    "reason": "stop"
   }
  ],
- "generated_at": "2026-12-05T12:30:45+00:00"
+ "generated_at": "2026-12-05T13:32:54+00:00"
 }
