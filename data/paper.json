@@ -2,15 +2,15 @@
  "source": "souza-algo paper trader",
  "mode": "papel",
  "currency": "USD",
- "last_run": "2026-12-08T23:22:00+00:00",
+ "last_run": "2026-12-09T00:26:00+00:00",
  "account": {
   "currency": "USD",
   "start_balance": 1000.0,
   "balance": 1110.874784,
-  "equity": 1133.672489,
-  "unrealized_pnl": 22.797704,
-  "pnl": 133.672489,
-  "pnl_pct": 13.367249,
+  "equity": 1134.983526,
+  "unrealized_pnl": 24.108741,
+  "pnl": 134.983526,
+  "pnl_pct": 13.498353,
   "trades_closed": 17,
   "wins": 11,
   "win_rate": 64.705882,
@@ -24,7 +24,7 @@
    "roll_exp": 1.094319,
    "roll_n": 30,
    "source": "sombra+papel(6)",
-   "updated": "2026-12-08T23:22:22.344191+00:00"
+   "updated": "2026-12-09T00:26:07.149727+00:00"
   },
   {
    "name": "TR_DONCHIAN",
@@ -33,7 +33,7 @@
    "roll_exp": 0.955289,
    "roll_n": 30,
    "source": "sombra+papel(11)",
-   "updated": "2026-12-08T23:22:22.077917+00:00"
+   "updated": "2026-12-09T00:26:06.899297+00:00"
   }
  ],
  "positions": [
@@ -48,9 +48,9 @@
    "stop": 3.115996,
    "target": 1.014275,
    "risk_usd": 5.0,
-   "last_price": 2.952,
-   "price_ts": "2026-12-08T22:00:00+00:00",
-   "unrealized_pnl": -3.049269,
+   "last_price": 2.937,
+   "price_ts": "2026-12-08T23:00:00+00:00",
+   "unrealized_pnl": -2.870844,
    "opened_at": "2026-12-05T02:00:00+00:00",
    "max_exit_at": "2026-12-25T01:00:00+00:00",
    "closed_at": null,
@@ -71,9 +71,9 @@
    "stop": 0.625311,
    "target": 0.407301,
    "risk_usd": 5.0,
-   "last_price": 0.528,
-   "price_ts": "2026-12-08T22:00:00+00:00",
-   "unrealized_pnl": 6.159015,
+   "last_price": 0.525,
+   "price_ts": "2026-12-08T23:00:00+00:00",
+   "unrealized_pnl": 6.503036,
    "opened_at": "2026-12-04T18:00:00+00:00",
    "max_exit_at": "2026-12-24T17:00:00+00:00",
    "closed_at": null,
@@ -94,9 +94,9 @@
    "stop": 4.457182,
    "target": 2.915896,
    "risk_usd": 5.0,
-   "last_price": 3.87,
-   "price_ts": "2026-12-08T22:00:00+00:00",
-   "unrealized_pnl": 4.524218,
+   "last_price": 3.853,
+   "price_ts": "2026-12-08T23:00:00+00:00",
+   "unrealized_pnl": 4.799962,
    "opened_at": "2026-12-04T16:00:00+00:00",
    "max_exit_at": "2026-12-24T15:00:00+00:00",
    "closed_at": null,
@@ -117,9 +117,9 @@
    "stop": 54040.257523,
    "target": 36836.707758,
    "risk_usd": 5.0,
-   "last_price": 47564.25,
-   "price_ts": "2026-12-08T22:00:00+00:00",
-   "unrealized_pnl": 4.410859,
+   "last_price": 47328.08,
+   "price_ts": "2026-12-08T23:00:00+00:00",
+   "unrealized_pnl": 4.754059,
    "opened_at": "2026-12-04T08:00:00+00:00",
    "max_exit_at": "2026-12-24T07:00:00+00:00",
    "closed_at": null,
@@ -140,9 +140,9 @@
    "stop": 1.351226,
    "target": 0.408091,
    "risk_usd": 5.0,
-   "last_price": 1.019,
-   "price_ts": "2026-12-08T22:00:00+00:00",
-   "unrealized_pnl": 2.045138,
+   "last_price": 1.011,
+   "price_ts": "2026-12-08T23:00:00+00:00",
+   "unrealized_pnl": 2.214785,
    "opened_at": "2026-12-04T00:00:00+00:00",
    "max_exit_at": "2027-01-02T00:00:00+00:00",
    "closed_at": null,
@@ -164,7 +164,7 @@
    "target": 0.248552,
    "risk_usd": 5.0,
    "last_price": 0.2694,
-   "price_ts": "2026-12-08T22:00:00+00:00",
+   "price_ts": "2026-12-08T23:00:00+00:00",
    "unrealized_pnl": 8.707743,
    "opened_at": "2026-11-30T00:00:00+00:00",
    "max_exit_at": "2026-12-29T00:00:00+00:00",
@@ -589,6 +589,46 @@
  "trades_total": 17,
  "events": [
   {
+   "ts": "2026-12-09T00:26:06.604130+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: SW_BREAKOUT SUIUSDT SHORT tempo R=+1.25 — Veto/rejeição custou +1,25R em SW_BREAKOUT: revisar o critério Risco"
+  },
+  {
+   "ts": "2026-12-09T00:26:06.599415+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: SW_BREAKOUT FILUSDT SHORT tempo R=+1.59 — Veto/rejeição custou +1,59R em SW_BREAKOUT: revisar o critério Risco"
+  },
+  {
+   "ts": "2026-12-09T00:26:06.594435+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: SW_BREAKOUT ETCUSDT SHORT tempo R=+1.74 — Veto/rejeição custou +1,74R em SW_BREAKOUT: revisar o critério Risco"
+  },
+  {
+   "ts": "2026-12-09T00:26:06.589576+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: SW_BREAKOUT LTCUSDT SHORT tempo R=+1.77 — Veto/rejeição custou +1,77R em SW_BREAKOUT: revisar o critério Risco"
+  },
+  {
+   "ts": "2026-12-09T00:26:06.585068+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: SW_BREAKOUT DOTUSDT SHORT tempo R=+1.69 — Veto/rejeição custou +1,69R em SW_BREAKOUT: revisar o critério Risco"
+  },
+  {
+   "ts": "2026-12-09T00:26:06.580365+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: SW_BREAKOUT AVAXUSDT SHORT tempo R=+1.41 — Veto/rejeição custou +1,41R em SW_BREAKOUT: revisar o critério Risco"
+  },
+  {
+   "ts": "2026-12-09T00:26:06.575699+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: SW_BREAKOUT XRPUSDT SHORT tempo R=+1.81 — Veto/rejeição custou +1,81R em SW_BREAKOUT: revisar o critério Risco"
+  },
+  {
+   "ts": "2026-12-09T00:26:06.569190+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: SW_BREAKOUT ETHUSDT SHORT tempo R=+2.33 — Veto/rejeição custou +2,33R em SW_BREAKOUT: revisar o critério Risco"
+  },
+  {
    "ts": "2026-12-08T09:14:04.973228+00:00",
    "kind": "SOMBRA",
    "msg": "sombra: TR_DONCHIAN TRXUSDT SHORT stop R=-1.08 — Veto/rejeição acertou em TR_DONCHIAN: evitou 1,08R"
@@ -847,46 +887,6 @@
    "ts": "2026-12-05T00:33:33.460088+00:00",
    "kind": "SOMBRA",
    "msg": "sombra: SW_BREAKOUT XRPUSDT SHORT (vetada, score 64) — sem ordem"
-  },
-  {
-   "ts": "2026-12-05T00:33:33.408325+00:00",
-   "kind": "APROVADOR",
-   "msg": "REJEITOU SW_BREAKOUT SOLUSDT SHORT · score 64 — VETO: 6 posições correlacionadas (corr>0,8) na mesma direção; Exposição 6 correlac. (0/10); Risco folga 0,36% (2/15)"
-  },
-  {
-   "ts": "2026-12-05T00:33:33.408262+00:00",
-   "kind": "SOMBRA",
-   "msg": "sombra: SW_BREAKOUT SOLUSDT SHORT (vetada, score 64) — sem ordem"
-  },
-  {
-   "ts": "2026-12-05T00:33:33.358306+00:00",
-   "kind": "APROVADOR",
-   "msg": "REJEITOU SW_BREAKOUT BNBUSDT SHORT · score 64 — VETO: 6 posições correlacionadas (corr>0,8) na mesma direção; Exposição 6 correlac. (0/10); Risco folga 0,36% (2/15)"
-  },
-  {
-   "ts": "2026-12-05T00:33:33.358256+00:00",
-   "kind": "SOMBRA",
-   "msg": "sombra: SW_BREAKOUT BNBUSDT SHORT (vetada, score 64) — sem ordem"
-  },
-  {
-   "ts": "2026-12-05T00:33:33.307329+00:00",
-   "kind": "APROVADOR",
-   "msg": "REJEITOU SW_BREAKOUT ETHUSDT SHORT · score 64 — VETO: 6 posições correlacionadas (corr>0,8) na mesma direção; Exposição 6 correlac. (0/10); Risco folga 0,36% (2/15)"
-  },
-  {
-   "ts": "2026-12-05T00:33:33.307273+00:00",
-   "kind": "SOMBRA",
-   "msg": "sombra: SW_BREAKOUT ETHUSDT SHORT (vetada, score 64) — sem ordem"
-  },
-  {
-   "ts": "2026-12-05T00:33:33.259118+00:00",
-   "kind": "APROVADOR",
-   "msg": "REJEITOU SW_BREAKOUT BTCUSDT SHORT · score 70 — VETO: já existe posição em BTCUSDT; Risco folga 0,36% (2/15); Exposição 2 correlac. (3/10)"
-  },
-  {
-   "ts": "2026-12-05T00:33:33.259067+00:00",
-   "kind": "SOMBRA",
-   "msg": "sombra: SW_BREAKOUT BTCUSDT SHORT (vetada, score 70) — sem ordem"
   }
  ],
  "equity_curve": [
@@ -944,7 +944,7 @@
   ]
  ],
  "equity_last": [
-  "2026-12-08T23:22:00+00:00",
+  "2026-12-09T00:26:00+00:00",
   1110.874784
  ],
  "approver": {
@@ -1735,19 +1735,19 @@
   "schema": "brain.lesson.v1",
   "window_days": 7,
   "paper_total": 53,
-  "shadow_total": 306,
+  "shadow_total": 322,
   "weekly": [
    {
     "lesson_code": "py.learn.lesson.win_time",
     "strategy": "SW_BREAKOUT+F",
     "side": null,
-    "count": 6,
-    "avg_R": 1.345,
+    "count": 3,
+    "avg_R": 1.668,
     "win_rate": 100.0,
     "top_symbols": [
-     "SOLUSDT",
-     "NEARUSDT",
-     "ATOMUSDT"
+     "DOGEUSDT",
+     "ADAUSDT",
+     "BCHUSDT"
     ],
     "lesson_pt": "Lucro pequeno no prazo em SW_BREAKOUT+F: alvo talvez longo demais para 1d",
     "lesson_en": "Small profit at the deadline in SW_BREAKOUT+F: target may be too far for 1d",
@@ -1764,13 +1764,13 @@
     "lesson_code": "py.learn.lesson.win_time",
     "strategy": "SW_BREAKOUT",
     "side": null,
-    "count": 6,
-    "avg_R": 1.345,
+    "count": 3,
+    "avg_R": 1.668,
     "win_rate": 100.0,
     "top_symbols": [
-     "SOLUSDT",
-     "NEARUSDT",
-     "ATOMUSDT"
+     "DOGEUSDT",
+     "ADAUSDT",
+     "BCHUSDT"
     ],
     "lesson_pt": "Lucro pequeno no prazo em SW_BREAKOUT: alvo talvez longo demais para 1d",
     "lesson_en": "Small profit at the deadline in SW_BREAKOUT: target may be too far for 1d",
@@ -1936,7 +1936,7 @@
     "lesson_code": "py.learn.lesson.shadow_right",
     "strategy": "TR_DONCHIAN",
     "side": null,
-    "count": 17,
+    "count": 16,
     "avg_R": -1.048,
     "win_rate": 0.0,
     "top_symbols": [
@@ -1955,7 +1955,7 @@
        "sign": false
       },
       "strategy": "TR_DONCHIAN",
-      "side": "LONG"
+      "side": "SHORT"
      }
     }
    },
@@ -1986,6 +1986,68 @@
        "params": {}
       },
       "strategy": "TR_DONCHIAN",
+      "side": "SHORT"
+     }
+    }
+   },
+   {
+    "lesson_code": "py.learn.lesson.shadow_cost",
+    "strategy": "SW_BREAKOUT",
+    "side": null,
+    "count": 13,
+    "avg_R": 2.192,
+    "win_rate": 100.0,
+    "top_symbols": [
+     "BTCUSDT",
+     "BNBUSDT",
+     "ETHUSDT"
+    ],
+    "lesson_pt": "Veto/rejeição custou +2,19R em SW_BREAKOUT: revisar o critério Risco",
+    "lesson_en": "Veto/rejection cost +2.19R in SW_BREAKOUT: review the Risk criterion",
+    "code": {
+     "key": "py.learn.lesson.shadow_cost",
+     "params": {
+      "r": {
+       "n": 2.19,
+       "d": 2,
+       "sign": false
+      },
+      "crit": {
+       "key": "ap.part.risco",
+       "params": {}
+      },
+      "strategy": "SW_BREAKOUT",
+      "side": "SHORT"
+     }
+    }
+   },
+   {
+    "lesson_code": "py.learn.lesson.shadow_cost",
+    "strategy": "SW_BREAKOUT+F",
+    "side": null,
+    "count": 11,
+    "avg_R": 2.072,
+    "win_rate": 100.0,
+    "top_symbols": [
+     "XRPUSDT",
+     "BTCUSDT",
+     "LTCUSDT"
+    ],
+    "lesson_pt": "Veto/rejeição custou +2,07R em SW_BREAKOUT+F: revisar o critério Exposição",
+    "lesson_en": "Veto/rejection cost +2.07R in SW_BREAKOUT+F: review the Exposure criterion",
+    "code": {
+     "key": "py.learn.lesson.shadow_cost",
+     "params": {
+      "r": {
+       "n": 2.07,
+       "d": 2,
+       "sign": false
+      },
+      "crit": {
+       "key": "ap.part.exposicao",
+       "params": {}
+      },
+      "strategy": "SW_BREAKOUT+F",
       "side": "SHORT"
      }
     }
@@ -2054,67 +2116,6 @@
    },
    {
     "lesson_code": "py.learn.lesson.shadow_cost",
-    "strategy": "SW_BREAKOUT+F",
-    "side": null,
-    "count": 5,
-    "avg_R": 2.5,
-    "win_rate": 100.0,
-    "top_symbols": [
-     "BTCUSDT",
-     "XRPUSDT",
-     "LTCUSDT"
-    ],
-    "lesson_pt": "Veto/rejeição custou +2,50R em SW_BREAKOUT+F: revisar o critério Exposição",
-    "lesson_en": "Veto/rejection cost +2.50R in SW_BREAKOUT+F: review the Exposure criterion",
-    "code": {
-     "key": "py.learn.lesson.shadow_cost",
-     "params": {
-      "r": {
-       "n": 2.5,
-       "d": 2,
-       "sign": false
-      },
-      "crit": {
-       "key": "ap.part.exposicao",
-       "params": {}
-      },
-      "strategy": "SW_BREAKOUT+F",
-      "side": "SHORT"
-     }
-    }
-   },
-   {
-    "lesson_code": "py.learn.lesson.shadow_cost",
-    "strategy": "SW_BREAKOUT",
-    "side": null,
-    "count": 5,
-    "avg_R": 2.983,
-    "win_rate": 100.0,
-    "top_symbols": [
-     "BTCUSDT",
-     "BNBUSDT"
-    ],
-    "lesson_pt": "Veto/rejeição custou +2,98R em SW_BREAKOUT: revisar o critério Risco",
-    "lesson_en": "Veto/rejection cost +2.98R in SW_BREAKOUT: review the Risk criterion",
-    "code": {
-     "key": "py.learn.lesson.shadow_cost",
-     "params": {
-      "r": {
-       "n": 2.98,
-       "d": 2,
-       "sign": false
-      },
-      "crit": {
-       "key": "ap.part.risco",
-       "params": {}
-      },
-      "strategy": "SW_BREAKOUT",
-      "side": "SHORT"
-     }
-    }
-   },
-   {
-    "lesson_code": "py.learn.lesson.shadow_cost",
     "strategy": "TR_DONCHIAN",
     "side": null,
     "count": 4,
@@ -2146,6 +2147,37 @@
    },
    {
     "lesson_code": "py.learn.lesson.shadow_cost",
+    "strategy": "SW_BREAKOUT+F",
+    "side": null,
+    "count": 3,
+    "avg_R": 2.089,
+    "win_rate": 100.0,
+    "top_symbols": [
+     "BTCUSDT",
+     "DOTUSDT",
+     "FILUSDT"
+    ],
+    "lesson_pt": "Veto/rejeição custou +2,09R em SW_BREAKOUT+F: revisar o critério Risco",
+    "lesson_en": "Veto/rejection cost +2.09R in SW_BREAKOUT+F: review the Risk criterion",
+    "code": {
+     "key": "py.learn.lesson.shadow_cost",
+     "params": {
+      "r": {
+       "n": 2.09,
+       "d": 2,
+       "sign": false
+      },
+      "crit": {
+       "key": "ap.part.risco",
+       "params": {}
+      },
+      "strategy": "SW_BREAKOUT+F",
+      "side": "SHORT"
+     }
+    }
+   },
+   {
+    "lesson_code": "py.learn.lesson.shadow_cost",
     "strategy": "SW_BREAKOUT",
     "side": null,
     "count": 3,
@@ -2170,35 +2202,6 @@
        "params": {}
       },
       "strategy": "SW_BREAKOUT",
-      "side": "SHORT"
-     }
-    }
-   },
-   {
-    "lesson_code": "py.learn.lesson.shadow_cost",
-    "strategy": "SW_BREAKOUT+F",
-    "side": null,
-    "count": 1,
-    "avg_R": 2.984,
-    "win_rate": 100.0,
-    "top_symbols": [
-     "BTCUSDT"
-    ],
-    "lesson_pt": "Veto/rejeição custou +2,98R em SW_BREAKOUT+F: revisar o critério Risco",
-    "lesson_en": "Veto/rejection cost +2.98R in SW_BREAKOUT+F: review the Risk criterion",
-    "code": {
-     "key": "py.learn.lesson.shadow_cost",
-     "params": {
-      "r": {
-       "n": 2.98,
-       "d": 2,
-       "sign": false
-      },
-      "crit": {
-       "key": "ap.part.risco",
-       "params": {}
-      },
-      "strategy": "SW_BREAKOUT+F",
       "side": "SHORT"
      }
     }
@@ -3055,10 +3058,10 @@
      "side": "LONG",
      "entry_ts": "2026-12-04 17:00:00+00:00",
      "entry": 3741.22189,
-     "stop": 3723.444549,
+     "stop": 3723.712056,
      "qty": 0.149202
     },
-    "last_bar_ts": "2026-12-08 21:00:00+00:00",
+    "last_bar_ts": "2026-12-08 23:00:00+00:00",
     "demo_ready": false,
     "demo_progress": "13/30",
     "demo_rule_pt": "demo_ready = verdadeiro só com >= 30 trades de papel FECHADOS e R líquido total (após custos) > 0. Informativo: nada se conecta a conta demo ou corretora."
@@ -3169,7 +3172,7 @@
     "open_risk_usd": 17.5,
     "open_positions": 6,
     "trades_closed": 22,
-    "as_of": "2026-12-08T23:22:00+00:00",
+    "as_of": "2026-12-09T00:26:00+00:00",
     "by_strategy": [
      {
       "strategy": "SW_BREAKOUT+F",
@@ -3205,7 +3208,7 @@
     "open_risk_usd": 20.0,
     "open_positions": 2,
     "trades_closed": 14,
-    "as_of": "2026-12-08T23:22:00+00:00",
+    "as_of": "2026-12-09T00:26:00+00:00",
     "by_strategy": [
      {
       "strategy": "TF_CLENOW_NAS100_D1",
@@ -3245,7 +3248,7 @@
    "open_risk_usd": 30.0,
    "open_positions": 6,
    "trades_closed": 17,
-   "as_of": "2026-12-08T23:22:00+00:00",
+   "as_of": "2026-12-09T00:26:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT",
@@ -3274,7 +3277,7 @@
    "open_risk_usd": 17.5,
    "open_positions": 6,
    "trades_closed": 22,
-   "as_of": "2026-12-08T23:22:00+00:00",
+   "as_of": "2026-12-09T00:26:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT+F",
@@ -3310,7 +3313,7 @@
    "open_risk_usd": 20.0,
    "open_positions": 2,
    "trades_closed": 14,
-   "as_of": "2026-12-08T23:22:00+00:00",
+   "as_of": "2026-12-09T00:26:00+00:00",
    "by_strategy": [
     {
      "strategy": "TF_CLENOW_NAS100_D1",
@@ -3653,7 +3656,7 @@
    "opened_at": "2026-12-04T17:00:00+00:00",
    "closed_at": null,
    "entry": 3741.22189,
-   "stop": 3723.444549,
+   "stop": 3723.712056,
    "stop_derived": false,
    "exit": null,
    "qty": 0.149202,
@@ -4874,5 +4877,5 @@
    "reason": "stop"
   }
  ],
- "generated_at": "2026-12-08T23:22:24+00:00"
+ "generated_at": "2026-12-09T00:26:08+00:00"
 }
