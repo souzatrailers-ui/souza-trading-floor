@@ -2,15 +2,15 @@
  "source": "souza-algo paper trader",
  "mode": "papel",
  "currency": "USD",
- "last_run": "2026-12-14T22:00:00+00:00",
+ "last_run": "2026-12-14T23:03:00+00:00",
  "account": {
   "currency": "USD",
   "start_balance": 1000.0,
   "balance": 1110.874784,
-  "equity": 1141.016993,
-  "unrealized_pnl": 30.142208,
-  "pnl": 141.016993,
-  "pnl_pct": 14.101699,
+  "equity": 1145.358802,
+  "unrealized_pnl": 34.484017,
+  "pnl": 145.358802,
+  "pnl_pct": 14.53588,
   "trades_closed": 17,
   "wins": 11,
   "win_rate": 64.705882,
@@ -24,7 +24,7 @@
    "roll_exp": 1.154757,
    "roll_n": 30,
    "source": "sombra+papel(6)",
-   "updated": "2026-12-14T22:00:57.058241+00:00"
+   "updated": "2026-12-14T23:03:32.460566+00:00"
   },
   {
    "name": "TR_DONCHIAN",
@@ -33,7 +33,7 @@
    "roll_exp": 0.957411,
    "roll_n": 30,
    "source": "sombra+papel(11)",
-   "updated": "2026-12-14T22:00:56.799402+00:00"
+   "updated": "2026-12-14T23:03:31.516155+00:00"
   }
  ],
  "positions": [
@@ -48,9 +48,9 @@
    "stop": 3.115996,
    "target": 1.014275,
    "risk_usd": 5.0,
-   "last_price": 2.332,
-   "price_ts": "2026-12-14T21:00:00+00:00",
-   "unrealized_pnl": 4.32564,
+   "last_price": 2.292,
+   "price_ts": "2026-12-14T22:00:00+00:00",
+   "unrealized_pnl": 4.80144,
    "opened_at": "2026-12-05T02:00:00+00:00",
    "max_exit_at": "2026-12-25T01:00:00+00:00",
    "closed_at": null,
@@ -71,9 +71,9 @@
    "stop": 0.625311,
    "target": 0.407301,
    "risk_usd": 5.0,
-   "last_price": 0.537,
-   "price_ts": "2026-12-14T21:00:00+00:00",
-   "unrealized_pnl": 5.126951,
+   "last_price": 0.532,
+   "price_ts": "2026-12-14T22:00:00+00:00",
+   "unrealized_pnl": 5.70032,
    "opened_at": "2026-12-04T18:00:00+00:00",
    "max_exit_at": "2026-12-24T17:00:00+00:00",
    "closed_at": null,
@@ -94,9 +94,9 @@
    "stop": 4.457182,
    "target": 2.915896,
    "risk_usd": 5.0,
-   "last_price": 3.838,
-   "price_ts": "2026-12-14T21:00:00+00:00",
-   "unrealized_pnl": 5.043265,
+   "last_price": 3.752,
+   "price_ts": "2026-12-14T22:00:00+00:00",
+   "unrealized_pnl": 6.438204,
    "opened_at": "2026-12-04T16:00:00+00:00",
    "max_exit_at": "2026-12-24T15:00:00+00:00",
    "closed_at": null,
@@ -117,9 +117,9 @@
    "stop": 54040.257523,
    "target": 36836.707758,
    "risk_usd": 5.0,
-   "last_price": 46396.73,
-   "price_ts": "2026-12-14T21:00:00+00:00",
-   "unrealized_pnl": 6.107486,
+   "last_price": 45334.44,
+   "price_ts": "2026-12-14T22:00:00+00:00",
+   "unrealized_pnl": 7.651194,
    "opened_at": "2026-12-04T08:00:00+00:00",
    "max_exit_at": "2026-12-24T07:00:00+00:00",
    "closed_at": null,
@@ -140,9 +140,9 @@
    "stop": 1.351226,
    "target": 0.408091,
    "risk_usd": 5.0,
-   "last_price": 0.951,
-   "price_ts": "2026-12-14T21:00:00+00:00",
-   "unrealized_pnl": 3.487139,
+   "last_price": 0.94,
+   "price_ts": "2026-12-14T22:00:00+00:00",
+   "unrealized_pnl": 3.720403,
    "opened_at": "2026-12-04T00:00:00+00:00",
    "max_exit_at": "2027-01-02T00:00:00+00:00",
    "closed_at": null,
@@ -163,9 +163,9 @@
    "stop": 0.314817,
    "target": 0.248552,
    "risk_usd": 5.0,
-   "last_price": 0.2782,
-   "price_ts": "2026-12-14T21:00:00+00:00",
-   "unrealized_pnl": 6.051729,
+   "last_price": 0.2778,
+   "price_ts": "2026-12-14T22:00:00+00:00",
+   "unrealized_pnl": 6.172457,
    "opened_at": "2026-11-30T00:00:00+00:00",
    "max_exit_at": "2026-12-29T00:00:00+00:00",
    "closed_at": null,
@@ -589,6 +589,16 @@
  "trades_total": 17,
  "events": [
   {
+   "ts": "2026-12-14T23:03:32.226326+00:00",
+   "kind": "APROVADOR",
+   "msg": "REJEITOU TR_DONCHIAN LINKUSDT SHORT · score 74 — VETO: 3 posições correlacionadas (corr>0,8) na mesma direção; Exposição 3 correlac. (0/10); Risco folga 1,35% (7/15)"
+  },
+  {
+   "ts": "2026-12-14T23:03:32.226157+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: TR_DONCHIAN LINKUSDT SHORT (vetada, score 74) — sem ordem"
+  },
+  {
    "ts": "2026-12-14T04:00:38.011763+00:00",
    "kind": "SOMBRA",
    "msg": "sombra: TR_DONCHIAN TRXUSDT SHORT stop R=-1.12 — Veto/rejeição acertou em TR_DONCHIAN: evitou 1,12R"
@@ -877,16 +887,6 @@
    "ts": "2026-12-05T05:25:14.156968+00:00",
    "kind": "APROVADOR",
    "msg": "REJEITOU TR_DONCHIAN TRXUSDT SHORT · score 79 — VETO: piso 4,5%: somaria 4,60%; VETO: já existe posição em TRXUSDT; Risco folga 0,00% (0/15)"
-  },
-  {
-   "ts": "2026-12-05T05:25:14.156912+00:00",
-   "kind": "SOMBRA",
-   "msg": "sombra: TR_DONCHIAN TRXUSDT SHORT (vetada, score 79) — sem ordem"
-  },
-  {
-   "ts": "2026-12-05T02:00:57.506296+00:00",
-   "kind": "ABRIU",
-   "msg": "[observação] TR_DONCHIAN NEARUSDT SHORT @ 2.69565 stop 3.116 alvo 1.01427 risco $5.00 (PAPEL)"
   }
  ],
  "equity_curve": [
@@ -944,7 +944,7 @@
   ]
  ],
  "equity_last": [
-  "2026-12-14T22:00:00+00:00",
+  "2026-12-14T23:03:00+00:00",
   1110.874784
  ],
  "approver": {
@@ -967,8 +967,27 @@
   ],
   "kill_switch": false,
   "approved": 23,
-  "rejected": 257,
+  "rejected": 258,
   "decisions": [
+   {
+    "ts": "2026-12-14T23:03:32.225076+00:00",
+    "strategy": "TR_DONCHIAN",
+    "symbol": "LINKUSDT",
+    "tf": "1h",
+    "side": "VENDA",
+    "signal_ts": "2026-12-14T22:00:00+00:00",
+    "score": 74,
+    "decision": "REJEITADO",
+    "size_mult": 0.0,
+    "reasons": [
+     "VETO: 3 posições correlacionadas (corr>0,8) na mesma direção",
+     "Exposição 3 correlac. (0/10)",
+     "Risco folga 1,35% (7/15)",
+     "R:R 1:4,0 (15/15)",
+     "Lições similares: Veto/rejeição acertou em TR_DONCHIAN: evitou 1,05R; Alta volatilidade: reduzir tamanho ou esperar regime normal em TR_DONCHIAN",
+     "Cético/Notícias: não disponíveis no paper trader (não pontuados)"
+    ]
+   },
    {
     "ts": "2026-12-13T01:19:03.574276+00:00",
     "strategy": "SW_BREAKOUT",
@@ -1704,25 +1723,6 @@
     "reasons": [
      "VETO: 4 posições correlacionadas (corr>0,8) na mesma direção",
      "Exposição 4 correlac. (0/10)",
-     "Risco folga 0,36% (2/15)",
-     "R:R 1:4,0 (15/15)",
-     "Lições similares: Alta volatilidade: reduzir tamanho ou esperar regime normal em TR_DONCHIAN; Veto/rejeição acertou em TR_DONCHIAN: evitou 1,05R",
-     "Cético/Notícias: não disponíveis no paper trader (não pontuados)"
-    ]
-   },
-   {
-    "ts": "2026-12-04T20:08:28.444905+00:00",
-    "strategy": "TR_DONCHIAN",
-    "symbol": "SOLUSDT",
-    "tf": "1h",
-    "side": "VENDA",
-    "signal_ts": "2026-12-04T19:00:00+00:00",
-    "score": 67,
-    "decision": "REJEITADO",
-    "size_mult": 0.0,
-    "reasons": [
-     "VETO: 6 posições correlacionadas (corr>0,8) na mesma direção",
-     "Exposição 6 correlac. (0/10)",
      "Risco folga 0,36% (2/15)",
      "R:R 1:4,0 (15/15)",
      "Lições similares: Alta volatilidade: reduzir tamanho ou esperar regime normal em TR_DONCHIAN; Veto/rejeição acertou em TR_DONCHIAN: evitou 1,05R",
@@ -2621,13 +2621,13 @@
      "demo_ready": false,
      "demo_progress": "14/30",
      "filter_actions": {
-      "full": 56,
+      "full": 58,
       "half_vol": 171,
       "skip_btc": 3
      },
      "approver": {
       "APROVADO": 16,
-      "REJEITADO": 154
+      "REJEITADO": 155
      }
     },
     "delta_net_R": 2.005
@@ -2827,7 +2827,7 @@
     "equity": 1037.67,
     "open_positions": 0,
     "position": null,
-    "last_bar_ts": "2026-12-14 20:00:00+00:00",
+    "last_bar_ts": "2026-12-14 21:00:00+00:00",
     "demo_ready": false,
     "demo_progress": "17/30",
     "demo_rule_pt": "demo_ready = verdadeiro só com >= 30 trades de papel FECHADOS e R líquido total (após custos) > 0. Informativo: nada se conecta a conta demo ou corretora."
@@ -2870,7 +2870,7 @@
     "equity": 1006.72,
     "open_positions": 0,
     "position": null,
-    "last_bar_ts": "2026-12-11 00:00:00+00:00",
+    "last_bar_ts": "2026-12-14 00:00:00+00:00",
     "demo_ready": false,
     "demo_progress": "1/30",
     "demo_rule_pt": "demo_ready = verdadeiro só com >= 30 trades de papel FECHADOS e R líquido total (após custos) > 0. Informativo: nada se conecta a conta demo ou corretora."
@@ -2913,13 +2913,13 @@
     "equity": 997.29,
     "open_positions": 0,
     "position": null,
-    "last_bar_ts": "2026-12-11 00:00:00+00:00",
+    "last_bar_ts": "2026-12-14 00:00:00+00:00",
     "demo_ready": false,
     "demo_progress": "1/30",
     "demo_rule_pt": "demo_ready = verdadeiro só com >= 30 trades de papel FECHADOS e R líquido total (após custos) > 0. Informativo: nada se conecta a conta demo ou corretora."
    }
   ],
-  "activity": 434,
+  "activity": 436,
   "accounts": [
    {
     "account": "ab-filtered",
@@ -2932,7 +2932,7 @@
     "open_risk_usd": 27.5,
     "open_positions": 8,
     "trades_closed": 22,
-    "as_of": "2026-12-14T22:00:00+00:00",
+    "as_of": "2026-12-14T23:03:00+00:00",
     "by_strategy": [
      {
       "strategy": "SW_BREAKOUT+F",
@@ -2968,7 +2968,7 @@
     "open_risk_usd": 0,
     "open_positions": 0,
     "trades_closed": 19,
-    "as_of": "2026-12-14T22:00:00+00:00",
+    "as_of": "2026-12-14T23:03:00+00:00",
     "by_strategy": [
      {
       "strategy": "TF_CLENOW_NAS100_D1",
@@ -3008,7 +3008,7 @@
    "open_risk_usd": 30.0,
    "open_positions": 6,
    "trades_closed": 17,
-   "as_of": "2026-12-14T22:00:00+00:00",
+   "as_of": "2026-12-14T23:03:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT",
@@ -3037,7 +3037,7 @@
    "open_risk_usd": 27.5,
    "open_positions": 8,
    "trades_closed": 22,
-   "as_of": "2026-12-14T22:00:00+00:00",
+   "as_of": "2026-12-14T23:03:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT+F",
@@ -3073,7 +3073,7 @@
    "open_risk_usd": 0,
    "open_positions": 0,
    "trades_closed": 19,
-   "as_of": "2026-12-14T22:00:00+00:00",
+   "as_of": "2026-12-14T23:03:00+00:00",
    "by_strategy": [
     {
      "strategy": "TF_CLENOW_NAS100_D1",
@@ -4747,5 +4747,5 @@
    "reason": "stop"
   }
  ],
- "generated_at": "2026-12-14T22:00:58+00:00"
+ "generated_at": "2026-12-14T23:03:34+00:00"
 }
