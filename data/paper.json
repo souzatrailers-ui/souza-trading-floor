@@ -2,15 +2,15 @@
  "source": "souza-algo paper trader",
  "mode": "papel",
  "currency": "USD",
- "last_run": "2026-12-24T19:03:00+00:00",
+ "last_run": "2026-12-24T20:18:00+00:00",
  "account": {
   "currency": "USD",
   "start_balance": 1000.0,
   "balance": 1100.297037,
-  "equity": 1115.108078,
-  "unrealized_pnl": 14.811041,
-  "pnl": 115.108078,
-  "pnl_pct": 11.510808,
+  "equity": 1115.237753,
+  "unrealized_pnl": 14.940716,
+  "pnl": 115.237753,
+  "pnl_pct": 11.523775,
   "trades_closed": 22,
   "wins": 13,
   "win_rate": 59.090909,
@@ -24,16 +24,16 @@
    "roll_exp": 1.123684,
    "roll_n": 30,
    "source": "sombra+papel(6)",
-   "updated": "2026-12-24T19:03:40.546428+00:00"
+   "updated": "2026-12-24T20:18:54.776457+00:00"
   },
   {
    "name": "TR_DONCHIAN",
    "enabled": false,
    "tier": "observação",
-   "roll_exp": -0.009695,
+   "roll_exp": 0.043455,
    "roll_n": 30,
    "source": "sombra+papel(16)",
-   "updated": "2026-12-24T19:03:40.264415+00:00"
+   "updated": "2026-12-24T20:18:54.206919+00:00"
   }
  ],
  "positions": [
@@ -48,9 +48,9 @@
    "stop": 39.399855,
    "target": 49.153905,
    "risk_usd": 5.0,
-   "last_price": 42.14,
-   "price_ts": "2026-12-24T18:00:00+00:00",
-   "unrealized_pnl": 2.023096,
+   "last_price": 41.99,
+   "price_ts": "2026-12-24T19:00:00+00:00",
+   "unrealized_pnl": 1.63864,
    "opened_at": "2026-12-16T02:00:00+00:00",
    "max_exit_at": "2027-01-05T01:00:00+00:00",
    "closed_at": null,
@@ -71,9 +71,9 @@
    "stop": 3.115996,
    "target": 1.014275,
    "risk_usd": 5.0,
-   "last_price": 2.201,
-   "price_ts": "2026-12-24T18:00:00+00:00",
-   "unrealized_pnl": 5.883886,
+   "last_price": 2.185,
+   "price_ts": "2026-12-24T19:00:00+00:00",
+   "unrealized_pnl": 6.074207,
    "opened_at": "2026-12-05T02:00:00+00:00",
    "max_exit_at": "2026-12-25T01:00:00+00:00",
    "closed_at": null,
@@ -94,9 +94,9 @@
    "stop": 1.351226,
    "target": 0.408091,
    "risk_usd": 5.0,
-   "last_price": 0.95,
-   "price_ts": "2026-12-24T18:00:00+00:00",
-   "unrealized_pnl": 3.508345,
+   "last_price": 0.939,
+   "price_ts": "2026-12-24T19:00:00+00:00",
+   "unrealized_pnl": 3.741609,
    "opened_at": "2026-12-04T00:00:00+00:00",
    "max_exit_at": "2027-01-02T00:00:00+00:00",
    "closed_at": null,
@@ -117,9 +117,9 @@
    "stop": 0.314817,
    "target": 0.248552,
    "risk_usd": 5.0,
-   "last_price": 0.287,
-   "price_ts": "2026-12-24T18:00:00+00:00",
-   "unrealized_pnl": 3.395714,
+   "last_price": 0.2867,
+   "price_ts": "2026-12-24T19:00:00+00:00",
+   "unrealized_pnl": 3.48626,
    "opened_at": "2026-11-30T00:00:00+00:00",
    "max_exit_at": "2026-12-29T00:00:00+00:00",
    "closed_at": null,
@@ -663,6 +663,11 @@
  "trades_total": 22,
  "events": [
   {
+   "ts": "2026-12-24T20:02:29.119865+00:00",
+   "kind": "SOMBRA",
+   "msg": "sombra: TR_DONCHIAN SOLUSDT SHORT tempo R=+0.56 — Veto/rejeição custou +0,56R em TR_DONCHIAN: revisar o critério Exposição"
+  },
+  {
    "ts": "2026-12-24T19:03:39.937789+00:00",
    "kind": "SOMBRA",
    "msg": "sombra: TR_DONCHIAN FILUSDT SHORT tempo R=+0.32 — Veto/rejeição custou +0,32R em TR_DONCHIAN: revisar o critério Exposição"
@@ -956,11 +961,6 @@
    "ts": "2026-12-16T17:01:00.035700+00:00",
    "kind": "SOMBRA",
    "msg": "sombra: TR_DONCHIAN LINKUSDT SHORT (vetada, score 64) — sem ordem"
-  },
-  {
-   "ts": "2026-12-16T16:01:03.563190+00:00",
-   "kind": "APROVADOR",
-   "msg": "REJEITOU TR_DONCHIAN APTUSDT SHORT · score 69 — VETO: piso 4,5%: somaria 4,50%; Risco folga 0,00% (0/15); Exposição 2 correlac. (3/10)"
   }
  ],
  "equity_curve": [
@@ -1038,7 +1038,7 @@
   ]
  ],
  "equity_last": [
-  "2026-12-24T19:03:00+00:00",
+  "2026-12-24T20:18:00+00:00",
   1100.297037
  ],
  "approver": {
@@ -1829,7 +1829,7 @@
   "schema": "brain.lesson.v1",
   "window_days": 7,
   "paper_total": 72,
-  "shadow_total": 460,
+  "shadow_total": 462,
   "weekly": [
    {
     "lesson_code": "py.learn.lesson.win_time",
@@ -2096,21 +2096,21 @@
     "lesson_code": "py.learn.lesson.shadow_cost",
     "strategy": "TR_DONCHIAN+F",
     "side": null,
-    "count": 5,
-    "avg_R": 0.613,
+    "count": 6,
+    "avg_R": 0.605,
     "win_rate": 100.0,
     "top_symbols": [
      "BTCUSDT",
      "XRPUSDT",
      "BNBUSDT"
     ],
-    "lesson_pt": "Veto/rejeição custou +0,61R em TR_DONCHIAN+F: revisar o critério Exposição",
-    "lesson_en": "Veto/rejection cost +0.61R in TR_DONCHIAN+F: review the Exposure criterion",
+    "lesson_pt": "Veto/rejeição custou +0,60R em TR_DONCHIAN+F: revisar o critério Exposição",
+    "lesson_en": "Veto/rejection cost +0.60R in TR_DONCHIAN+F: review the Exposure criterion",
     "code": {
      "key": "py.learn.lesson.shadow_cost",
      "params": {
       "r": {
-       "n": 0.61,
+       "n": 0.6,
        "d": 2,
        "sign": false
       },
@@ -2146,6 +2146,37 @@
        "sign": false
       },
       "strategy": "SW_BREAKOUT",
+      "side": "SHORT"
+     }
+    }
+   },
+   {
+    "lesson_code": "py.learn.lesson.shadow_cost",
+    "strategy": "TR_DONCHIAN",
+    "side": null,
+    "count": 4,
+    "avg_R": 0.644,
+    "win_rate": 100.0,
+    "top_symbols": [
+     "XRPUSDT",
+     "BNBUSDT",
+     "FILUSDT"
+    ],
+    "lesson_pt": "Veto/rejeição custou +0,64R em TR_DONCHIAN: revisar o critério Exposição",
+    "lesson_en": "Veto/rejection cost +0.64R in TR_DONCHIAN: review the Exposure criterion",
+    "code": {
+     "key": "py.learn.lesson.shadow_cost",
+     "params": {
+      "r": {
+       "n": 0.64,
+       "d": 2,
+       "sign": false
+      },
+      "crit": {
+       "key": "ap.part.exposicao",
+       "params": {}
+      },
+      "strategy": "TR_DONCHIAN",
       "side": "SHORT"
      }
     }
@@ -2198,37 +2229,6 @@
        "sign": false
       },
       "strategy": "SW_PULLBACK+F",
-      "side": "SHORT"
-     }
-    }
-   },
-   {
-    "lesson_code": "py.learn.lesson.shadow_cost",
-    "strategy": "TR_DONCHIAN",
-    "side": null,
-    "count": 3,
-    "avg_R": 0.671,
-    "win_rate": 100.0,
-    "top_symbols": [
-     "XRPUSDT",
-     "BNBUSDT",
-     "FILUSDT"
-    ],
-    "lesson_pt": "Veto/rejeição custou +0,67R em TR_DONCHIAN: revisar o critério Exposição",
-    "lesson_en": "Veto/rejection cost +0.67R in TR_DONCHIAN: review the Exposure criterion",
-    "code": {
-     "key": "py.learn.lesson.shadow_cost",
-     "params": {
-      "r": {
-       "n": 0.67,
-       "d": 2,
-       "sign": false
-      },
-      "crit": {
-       "key": "ap.part.exposicao",
-       "params": {}
-      },
-      "strategy": "TR_DONCHIAN",
       "side": "SHORT"
      }
     }
@@ -3113,7 +3113,7 @@
     "equity": 1034.6,
     "open_positions": 0,
     "position": null,
-    "last_bar_ts": "2026-12-24 04:00:00+00:00",
+    "last_bar_ts": "2026-12-24 18:00:00+00:00",
     "demo_ready": false,
     "demo_progress": "19/30",
     "demo_rule_pt": "demo_ready = verdadeiro só com >= 30 trades de papel FECHADOS e R líquido total (após custos) > 0. Informativo: nada se conecta a conta demo ou corretora."
@@ -3218,7 +3218,7 @@
     "open_risk_usd": 17.5,
     "open_positions": 5,
     "trades_closed": 29,
-    "as_of": "2026-12-24T19:03:00+00:00",
+    "as_of": "2026-12-24T20:18:00+00:00",
     "by_strategy": [
      {
       "strategy": "SW_BREAKOUT+F",
@@ -3254,7 +3254,7 @@
     "open_risk_usd": 0,
     "open_positions": 0,
     "trades_closed": 21,
-    "as_of": "2026-12-24T19:03:00+00:00",
+    "as_of": "2026-12-24T20:18:00+00:00",
     "by_strategy": [
      {
       "strategy": "TF_CLENOW_NAS100_D1",
@@ -3294,7 +3294,7 @@
    "open_risk_usd": 20.0,
    "open_positions": 4,
    "trades_closed": 22,
-   "as_of": "2026-12-24T19:03:00+00:00",
+   "as_of": "2026-12-24T20:18:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT",
@@ -3323,7 +3323,7 @@
    "open_risk_usd": 17.5,
    "open_positions": 5,
    "trades_closed": 29,
-   "as_of": "2026-12-24T19:03:00+00:00",
+   "as_of": "2026-12-24T20:18:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT+F",
@@ -3359,7 +3359,7 @@
    "open_risk_usd": 0,
    "open_positions": 0,
    "trades_closed": 21,
-   "as_of": "2026-12-24T19:03:00+00:00",
+   "as_of": "2026-12-24T20:18:00+00:00",
    "by_strategy": [
     {
      "strategy": "TF_CLENOW_NAS100_D1",
@@ -5231,5 +5231,5 @@
    "reason": "stop"
   }
  ],
- "generated_at": "2026-12-24T19:03:42+00:00"
+ "generated_at": "2026-12-24T20:18:56+00:00"
 }
