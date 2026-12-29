@@ -2,7 +2,7 @@
  "source": "souza-algo paper trader",
  "mode": "papel",
  "currency": "USD",
- "last_run": "2026-12-29T04:33:00+00:00",
+ "last_run": "2026-12-29T04:45:00+00:00",
  "account": {
   "currency": "USD",
   "start_balance": 1000.0,
@@ -24,7 +24,7 @@
    "roll_exp": 1.123684,
    "roll_n": 30,
    "source": "sombra+papel(6)",
-   "updated": "2026-12-29T04:33:46.012412+00:00"
+   "updated": "2026-12-29T04:45:57.946194+00:00"
   },
   {
    "name": "TR_DONCHIAN",
@@ -33,7 +33,7 @@
    "roll_exp": -0.07267,
    "roll_n": 30,
    "source": "sombra+papel(22)",
-   "updated": "2026-12-29T04:33:45.706540+00:00"
+   "updated": "2026-12-29T04:45:57.692277+00:00"
   }
  ],
  "positions": [
@@ -1183,7 +1183,7 @@
   ]
  ],
  "equity_last": [
-  "2026-12-29T04:33:00+00:00",
+  "2026-12-29T04:45:00+00:00",
   1078.298931
  ],
  "approver": {
@@ -3255,7 +3255,7 @@
     "open_risk_usd": 20.0,
     "open_positions": 5,
     "trades_closed": 32,
-    "as_of": "2026-12-29T04:33:00+00:00",
+    "as_of": "2026-12-29T04:45:00+00:00",
     "by_strategy": [
      {
       "strategy": "SW_BREAKOUT+F",
@@ -3291,7 +3291,7 @@
     "open_risk_usd": 0,
     "open_positions": 0,
     "trades_closed": 21,
-    "as_of": "2026-12-29T04:33:00+00:00",
+    "as_of": "2026-12-29T04:45:00+00:00",
     "by_strategy": [
      {
       "strategy": "TF_CLENOW_NAS100_D1",
@@ -3331,7 +3331,7 @@
    "open_risk_usd": 15.0,
    "open_positions": 3,
    "trades_closed": 28,
-   "as_of": "2026-12-29T04:33:00+00:00",
+   "as_of": "2026-12-29T04:45:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT",
@@ -3360,7 +3360,7 @@
    "open_risk_usd": 20.0,
    "open_positions": 5,
    "trades_closed": 32,
-   "as_of": "2026-12-29T04:33:00+00:00",
+   "as_of": "2026-12-29T04:45:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT+F",
@@ -3396,7 +3396,7 @@
    "open_risk_usd": 0,
    "open_positions": 0,
    "trades_closed": 21,
-   "as_of": "2026-12-29T04:33:00+00:00",
+   "as_of": "2026-12-29T04:45:00+00:00",
    "by_strategy": [
     {
      "strategy": "TF_CLENOW_NAS100_D1",
@@ -5444,5 +5444,5 @@
    "reason": "stop"
   }
  ],
- "generated_at": "2026-12-29T04:33:47+00:00"
+ "generated_at": "2026-12-29T04:45:59+00:00"
 }
