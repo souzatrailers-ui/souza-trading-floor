@@ -2,15 +2,15 @@
  "source": "souza-algo paper trader",
  "mode": "papel",
  "currency": "USD",
- "last_run": "2026-12-30T05:16:00+00:00",
+ "last_run": "2026-12-30T07:20:00+00:00",
  "account": {
   "currency": "USD",
   "start_balance": 1000.0,
   "balance": 1081.656014,
-  "equity": 1087.291475,
-  "unrealized_pnl": 5.635461,
-  "pnl": 87.291475,
-  "pnl_pct": 8.729147,
+  "equity": 1086.368303,
+  "unrealized_pnl": 4.712289,
+  "pnl": 86.368303,
+  "pnl_pct": 8.63683,
   "trades_closed": 29,
   "wins": 15,
   "win_rate": 51.724138,
@@ -24,16 +24,16 @@
    "roll_exp": 1.158382,
    "roll_n": 30,
    "source": "sombra+papel(7)",
-   "updated": "2026-12-30T05:16:00.041604+00:00"
+   "updated": "2026-12-30T07:20:26.288450+00:00"
   },
   {
    "name": "TR_DONCHIAN",
    "enabled": false,
    "tier": "observação",
-   "roll_exp": -0.070235,
+   "roll_exp": -0.070137,
    "roll_n": 30,
    "source": "sombra+papel(22)",
-   "updated": "2026-12-30T05:15:59.796007+00:00"
+   "updated": "2026-12-30T07:20:26.055154+00:00"
   }
  ],
  "positions": [
@@ -48,9 +48,9 @@
    "stop": 41.08188,
    "target": 34.223154,
    "risk_usd": 5.0,
-   "last_price": 39.4,
-   "price_ts": "2026-12-30T04:00:00+00:00",
-   "unrealized_pnl": 1.13044,
+   "last_price": 39.63,
+   "price_ts": "2026-12-30T06:00:00+00:00",
+   "unrealized_pnl": 0.292091,
    "opened_at": "2026-12-28T17:00:00+00:00",
    "max_exit_at": "2027-01-17T16:00:00+00:00",
    "closed_at": null,
@@ -71,9 +71,9 @@
    "stop": 1.351226,
    "target": 0.408091,
    "risk_usd": 5.0,
-   "last_price": 0.903,
-   "price_ts": "2026-12-30T04:00:00+00:00",
-   "unrealized_pnl": 4.505021,
+   "last_price": 0.907,
+   "price_ts": "2026-12-30T06:00:00+00:00",
+   "unrealized_pnl": 4.420198,
    "opened_at": "2026-12-04T00:00:00+00:00",
    "max_exit_at": "2027-01-02T00:00:00+00:00",
    "closed_at": null,
@@ -1188,7 +1188,7 @@
   ]
  ],
  "equity_last": [
-  "2026-12-30T05:16:00+00:00",
+  "2026-12-30T07:20:00+00:00",
   1081.656014
  ],
  "approver": {
@@ -3177,10 +3177,10 @@
      "side": "SHORT",
      "entry_ts": "2026-12-29 15:00:00+00:00",
      "entry": 3540.56579,
-     "stop": 3549.787155,
+     "stop": 3549.743011,
      "qty": 0.223818
     },
-    "last_bar_ts": "2026-12-30 03:00:00+00:00",
+    "last_bar_ts": "2026-12-30 06:00:00+00:00",
     "demo_ready": false,
     "demo_progress": "19/30",
     "demo_rule_pt": "demo_ready = verdadeiro só com >= 30 trades de papel FECHADOS e R líquido total (após custos) > 0. Informativo: nada se conecta a conta demo ou corretora."
@@ -3285,7 +3285,7 @@
     "open_risk_usd": 10.0,
     "open_positions": 3,
     "trades_closed": 34,
-    "as_of": "2026-12-30T05:16:00+00:00",
+    "as_of": "2026-12-30T07:20:00+00:00",
     "by_strategy": [
      {
       "strategy": "SW_BREAKOUT+F",
@@ -3321,7 +3321,7 @@
     "open_risk_usd": 10.0,
     "open_positions": 1,
     "trades_closed": 21,
-    "as_of": "2026-12-30T05:16:00+00:00",
+    "as_of": "2026-12-30T07:20:00+00:00",
     "by_strategy": [
      {
       "strategy": "TF_CLENOW_NAS100_D1",
@@ -3361,7 +3361,7 @@
    "open_risk_usd": 10.0,
    "open_positions": 2,
    "trades_closed": 29,
-   "as_of": "2026-12-30T05:16:00+00:00",
+   "as_of": "2026-12-30T07:20:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT",
@@ -3390,7 +3390,7 @@
    "open_risk_usd": 10.0,
    "open_positions": 3,
    "trades_closed": 34,
-   "as_of": "2026-12-30T05:16:00+00:00",
+   "as_of": "2026-12-30T07:20:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT+F",
@@ -3426,7 +3426,7 @@
    "open_risk_usd": 10.0,
    "open_positions": 1,
    "trades_closed": 21,
-   "as_of": "2026-12-30T05:16:00+00:00",
+   "as_of": "2026-12-30T07:20:00+00:00",
    "by_strategy": [
     {
      "strategy": "TF_CLENOW_NAS100_D1",
@@ -3527,7 +3527,7 @@
    "opened_at": "2026-12-29T15:00:00+00:00",
    "closed_at": null,
    "entry": 3540.56579,
-   "stop": 3549.787155,
+   "stop": 3549.743011,
    "stop_derived": false,
    "exit": null,
    "qty": 0.223818,
@@ -5496,5 +5496,5 @@
    "reason": "stop"
   }
  ],
- "generated_at": "2026-12-30T05:16:01+00:00"
+ "generated_at": "2026-12-30T07:20:27+00:00"
 }
