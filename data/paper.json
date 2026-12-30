@@ -2,15 +2,15 @@
  "source": "souza-algo paper trader",
  "mode": "papel",
  "currency": "USD",
- "last_run": "2026-12-30T13:16:00+00:00",
+ "last_run": "2026-12-30T14:16:00+00:00",
  "account": {
   "currency": "USD",
   "start_balance": 1000.0,
   "balance": 1081.656014,
-  "equity": 1085.272164,
-  "unrealized_pnl": 3.61615,
-  "pnl": 85.272164,
-  "pnl_pct": 8.527216,
+  "equity": 1085.281446,
+  "unrealized_pnl": 3.625432,
+  "pnl": 85.281446,
+  "pnl_pct": 8.528145,
   "trades_closed": 29,
   "wins": 15,
   "win_rate": 51.724138,
@@ -24,7 +24,7 @@
    "roll_exp": 1.158382,
    "roll_n": 30,
    "source": "sombra+papel(7)",
-   "updated": "2026-12-30T13:16:02.644208+00:00"
+   "updated": "2026-12-30T14:16:38.485534+00:00"
   },
   {
    "name": "TR_DONCHIAN",
@@ -33,7 +33,7 @@
    "roll_exp": -0.070137,
    "roll_n": 30,
    "source": "sombra+papel(22)",
-   "updated": "2026-12-30T13:16:01.812723+00:00"
+   "updated": "2026-12-30T14:16:38.174203+00:00"
   }
  ],
  "positions": [
@@ -48,9 +48,9 @@
    "stop": 41.08188,
    "target": 34.223154,
    "risk_usd": 5.0,
-   "last_price": 39.89,
-   "price_ts": "2026-12-30T12:00:00+00:00",
-   "unrealized_pnl": -0.655606,
+   "last_price": 39.87,
+   "price_ts": "2026-12-30T13:00:00+00:00",
+   "unrealized_pnl": -0.582707,
    "opened_at": "2026-12-28T17:00:00+00:00",
    "max_exit_at": "2027-01-17T16:00:00+00:00",
    "closed_at": null,
@@ -71,9 +71,9 @@
    "stop": 1.351226,
    "target": 0.408091,
    "risk_usd": 5.0,
-   "last_price": 0.914,
-   "price_ts": "2026-12-30T12:00:00+00:00",
-   "unrealized_pnl": 4.271756,
+   "last_price": 0.917,
+   "price_ts": "2026-12-30T13:00:00+00:00",
+   "unrealized_pnl": 4.208139,
    "opened_at": "2026-12-04T00:00:00+00:00",
    "max_exit_at": "2027-01-02T00:00:00+00:00",
    "closed_at": null,
@@ -1188,7 +1188,7 @@
   ]
  ],
  "equity_last": [
-  "2026-12-30T13:16:00+00:00",
+  "2026-12-30T14:16:00+00:00",
   1081.656014
  ],
  "approver": {
@@ -3180,7 +3180,7 @@
      "stop": 3534.830081,
      "qty": 0.223818
     },
-    "last_bar_ts": "2026-12-30 12:00:00+00:00",
+    "last_bar_ts": "2026-12-30 13:00:00+00:00",
     "demo_ready": false,
     "demo_progress": "19/30",
     "demo_rule_pt": "demo_ready = verdadeiro só com >= 30 trades de papel FECHADOS e R líquido total (após custos) > 0. Informativo: nada se conecta a conta demo ou corretora."
@@ -3285,7 +3285,7 @@
     "open_risk_usd": 10.0,
     "open_positions": 3,
     "trades_closed": 34,
-    "as_of": "2026-12-30T13:16:00+00:00",
+    "as_of": "2026-12-30T14:16:00+00:00",
     "by_strategy": [
      {
       "strategy": "SW_BREAKOUT+F",
@@ -3321,7 +3321,7 @@
     "open_risk_usd": 10.0,
     "open_positions": 1,
     "trades_closed": 21,
-    "as_of": "2026-12-30T13:16:00+00:00",
+    "as_of": "2026-12-30T14:16:00+00:00",
     "by_strategy": [
      {
       "strategy": "TF_CLENOW_NAS100_D1",
@@ -3361,7 +3361,7 @@
    "open_risk_usd": 10.0,
    "open_positions": 2,
    "trades_closed": 29,
-   "as_of": "2026-12-30T13:16:00+00:00",
+   "as_of": "2026-12-30T14:16:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT",
@@ -3390,7 +3390,7 @@
    "open_risk_usd": 10.0,
    "open_positions": 3,
    "trades_closed": 34,
-   "as_of": "2026-12-30T13:16:00+00:00",
+   "as_of": "2026-12-30T14:16:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT+F",
@@ -3426,7 +3426,7 @@
    "open_risk_usd": 10.0,
    "open_positions": 1,
    "trades_closed": 21,
-   "as_of": "2026-12-30T13:16:00+00:00",
+   "as_of": "2026-12-30T14:16:00+00:00",
    "by_strategy": [
     {
      "strategy": "TF_CLENOW_NAS100_D1",
@@ -5496,5 +5496,5 @@
    "reason": "stop"
   }
  ],
- "generated_at": "2026-12-30T13:16:07+00:00"
+ "generated_at": "2026-12-30T14:16:40+00:00"
 }
