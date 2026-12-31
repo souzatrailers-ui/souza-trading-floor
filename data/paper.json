@@ -2,15 +2,15 @@
  "source": "souza-algo paper trader",
  "mode": "papel",
  "currency": "USD",
- "last_run": "2026-12-31T03:00:00+00:00",
+ "last_run": "2026-12-31T04:15:00+00:00",
  "account": {
   "currency": "USD",
   "start_balance": 1000.0,
   "balance": 1076.286581,
-  "equity": 1080.415786,
-  "unrealized_pnl": 4.129205,
-  "pnl": 80.415786,
-  "pnl_pct": 8.041579,
+  "equity": 1080.191236,
+  "unrealized_pnl": 3.904655,
+  "pnl": 80.191236,
+  "pnl_pct": 8.019124,
   "trades_closed": 30,
   "wins": 15,
   "win_rate": 50.0,
@@ -24,7 +24,7 @@
    "roll_exp": 1.158382,
    "roll_n": 30,
    "source": "sombra+papel(7)",
-   "updated": "2026-12-31T03:00:58.004862+00:00"
+   "updated": "2026-12-31T04:15:57.094315+00:00"
   },
   {
    "name": "TR_DONCHIAN",
@@ -33,7 +33,7 @@
    "roll_exp": -0.070235,
    "roll_n": 30,
    "source": "sombra+papel(23)",
-   "updated": "2026-12-31T03:00:57.760455+00:00"
+   "updated": "2026-12-31T04:15:56.859881+00:00"
   }
  ],
  "positions": [
@@ -48,9 +48,9 @@
    "stop": 3.951705,
    "target": 7.822719,
    "risk_usd": 5.0,
-   "last_price": 5.015,
-   "price_ts": "2026-12-31T02:00:00+00:00",
-   "unrealized_pnl": 0.493625,
+   "last_price": 5.029,
+   "price_ts": "2026-12-31T03:00:00+00:00",
+   "unrealized_pnl": 0.565958,
    "opened_at": "2026-12-31T00:00:00+00:00",
    "max_exit_at": "2027-01-29T00:00:00+00:00",
    "closed_at": null,
@@ -71,9 +71,9 @@
    "stop": 1.351226,
    "target": 0.408091,
    "risk_usd": 5.0,
-   "last_price": 0.944,
-   "price_ts": "2026-12-31T02:00:00+00:00",
-   "unrealized_pnl": 3.63558,
+   "last_price": 0.958,
+   "price_ts": "2026-12-31T03:00:00+00:00",
+   "unrealized_pnl": 3.338697,
    "opened_at": "2026-12-04T00:00:00+00:00",
    "max_exit_at": "2027-01-02T00:00:00+00:00",
    "closed_at": null,
@@ -1216,7 +1216,7 @@
   ]
  ],
  "equity_last": [
-  "2026-12-31T03:00:00+00:00",
+  "2026-12-31T04:15:00+00:00",
   1076.286581
  ],
  "approver": {
@@ -2006,7 +2006,7 @@
  "lessons": {
   "schema": "brain.lesson.v1",
   "window_days": 7,
-  "paper_total": 86,
+  "paper_total": 87,
   "shadow_total": 490,
   "weekly": [
    {
@@ -2175,6 +2175,26 @@
      "params": {
       "tf": "1d",
       "strategy": "SW_BREAKOUT",
+      "side": "SHORT"
+     }
+    }
+   },
+   {
+    "lesson_code": "py.learn.lesson.win_plan",
+    "strategy": "TF_CLENOW_XAUUSD_H1",
+    "side": null,
+    "count": 1,
+    "avg_R": 0.508,
+    "win_rate": 100.0,
+    "top_symbols": [
+     "XAUUSD"
+    ],
+    "lesson_pt": "Plano executado até o alvo em TF_CLENOW_XAUUSD_H1: repetir as condições",
+    "lesson_en": "Plan ran to target in TF_CLENOW_XAUUSD_H1: repeat the conditions",
+    "code": {
+     "key": "py.learn.lesson.win_plan",
+     "params": {
+      "strategy": "TF_CLENOW_XAUUSD_H1",
       "side": "SHORT"
      }
     }
@@ -3084,16 +3104,16 @@
    {
     "name": "TF_CLENOW_XAUUSD_H1",
     "account": "clenow-paper",
-    "trades": 19,
-    "wins": 8,
-    "win_rate": 42.1,
-    "net_R": 3.46,
-    "avg_R": 0.182,
-    "pnl": 34.6,
-    "equity": 1034.6,
-    "open_positions": 1,
+    "trades": 20,
+    "wins": 9,
+    "win_rate": 45.0,
+    "net_R": 3.969,
+    "avg_R": 0.198,
+    "pnl": 39.69,
+    "equity": 1039.69,
+    "open_positions": 0,
     "demo_ready": false,
-    "demo_progress": "19/30"
+    "demo_progress": "20/30"
    },
    {
     "name": "TF_CLENOW_XAUUSD_D1",
@@ -3195,24 +3215,18 @@
     },
     "costs": "0.205 pts/side (USD/oz)",
     "data_source": "MT5 Vantage seed + Yahoo GCG27.CMX 1h × k=0.98692 (futures scaled to Vantage level)",
-    "trades": 19,
-    "wins": 8,
-    "win_rate": 42.1,
-    "net_R": 3.46,
-    "avg_R": 0.182,
-    "pnl": 34.6,
-    "equity": 1034.6,
-    "open_positions": 1,
-    "position": {
-     "side": "SHORT",
-     "entry_ts": "2026-12-29 15:00:00+00:00",
-     "entry": 3540.56579,
-     "stop": 3517.644975,
-     "qty": 0.223818
-    },
-    "last_bar_ts": "2026-12-31 01:00:00+00:00",
+    "trades": 20,
+    "wins": 9,
+    "win_rate": 45.0,
+    "net_R": 3.969,
+    "avg_R": 0.198,
+    "pnl": 39.69,
+    "equity": 1039.69,
+    "open_positions": 0,
+    "position": null,
+    "last_bar_ts": "2026-12-31 03:00:00+00:00",
     "demo_ready": false,
-    "demo_progress": "19/30",
+    "demo_progress": "20/30",
     "demo_rule_pt": "demo_ready = verdadeiro só com >= 30 trades de papel FECHADOS e R líquido total (após custos) > 0. Informativo: nada se conecta a conta demo ou corretora."
    },
    {
@@ -3321,7 +3335,7 @@
     "open_risk_usd": 15.0,
     "open_positions": 3,
     "trades_closed": 35,
-    "as_of": "2026-12-31T03:00:00+00:00",
+    "as_of": "2026-12-31T04:15:00+00:00",
     "by_strategy": [
      {
       "strategy": "SW_BREAKOUT+F",
@@ -3351,13 +3365,13 @@
     "db": "paper_clenow.db",
     "currency": "USD",
     "start_balance": 1000.0,
-    "balance": 1038.620741,
-    "equity": 1038.620741,
-    "realised_pnl": 38.620741,
-    "open_risk_usd": 20.0,
-    "open_positions": 2,
-    "trades_closed": 21,
-    "as_of": "2026-12-31T03:00:00+00:00",
+    "balance": 1043.704949,
+    "equity": 1043.704949,
+    "realised_pnl": 43.704949,
+    "open_risk_usd": 10.0,
+    "open_positions": 1,
+    "trades_closed": 22,
+    "as_of": "2026-12-31T04:15:00+00:00",
     "by_strategy": [
      {
       "strategy": "TF_CLENOW_NAS100_D1",
@@ -3375,10 +3389,10 @@
      },
      {
       "strategy": "TF_CLENOW_XAUUSD_H1",
-      "trades_closed": 19,
-      "realised_pnl": 34.604588,
-      "open_positions": 1,
-      "open_risk_usd": 10.0
+      "trades_closed": 20,
+      "realised_pnl": 39.688797,
+      "open_positions": 0,
+      "open_risk_usd": 0.0
      }
     ]
    }
@@ -3397,7 +3411,7 @@
    "open_risk_usd": 10.0,
    "open_positions": 2,
    "trades_closed": 30,
-   "as_of": "2026-12-31T03:00:00+00:00",
+   "as_of": "2026-12-31T04:15:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT",
@@ -3426,7 +3440,7 @@
    "open_risk_usd": 15.0,
    "open_positions": 3,
    "trades_closed": 35,
-   "as_of": "2026-12-31T03:00:00+00:00",
+   "as_of": "2026-12-31T04:15:00+00:00",
    "by_strategy": [
     {
      "strategy": "SW_BREAKOUT+F",
@@ -3456,13 +3470,13 @@
    "db": "paper_clenow.db",
    "currency": "USD",
    "start_balance": 1000.0,
-   "balance": 1038.620741,
-   "equity": 1038.620741,
-   "realised_pnl": 38.620741,
-   "open_risk_usd": 20.0,
-   "open_positions": 2,
-   "trades_closed": 21,
-   "as_of": "2026-12-31T03:00:00+00:00",
+   "balance": 1043.704949,
+   "equity": 1043.704949,
+   "realised_pnl": 43.704949,
+   "open_risk_usd": 10.0,
+   "open_positions": 1,
+   "trades_closed": 22,
+   "as_of": "2026-12-31T04:15:00+00:00",
    "by_strategy": [
     {
      "strategy": "TF_CLENOW_NAS100_D1",
@@ -3480,10 +3494,10 @@
     },
     {
      "strategy": "TF_CLENOW_XAUUSD_H1",
-     "trades_closed": 19,
-     "realised_pnl": 34.604588,
-     "open_positions": 1,
-     "open_risk_usd": 10.0
+     "trades_closed": 20,
+     "realised_pnl": 39.688797,
+     "open_positions": 0,
+     "open_risk_usd": 0.0
     }
    ]
   }
@@ -3544,13 +3558,35 @@
    },
    {
     "month": "2026-12",
-    "return_pct": -3.108618,
-    "pnl_usd": -33.322628,
-    "trades": 9
+    "return_pct": -2.63432,
+    "pnl_usd": -28.238419,
+    "trades": 10
    }
   ]
  },
  "all_trades": [
+  {
+   "id": "clenow-paper:22",
+   "account": "clenow-paper",
+   "status": "closed",
+   "strategy": "TF_CLENOW_XAUUSD_H1",
+   "symbol": "XAUUSD",
+   "tf": "1h",
+   "side": "VENDA",
+   "dir": -1,
+   "opened_at": "2026-12-29T15:00:00+00:00",
+   "closed_at": "2026-12-31T02:00:00+00:00",
+   "entry": 3540.56579,
+   "stop": 3585.244949,
+   "stop_derived": true,
+   "exit": 3517.849975,
+   "qty": 0.223818,
+   "risk_usd": 10.0,
+   "R": 0.508421,
+   "pnl_usd": 5.084208,
+   "fees_usd": 0.091765,
+   "reason": "stop"
+  },
   {
    "id": "main:30",
    "account": "main",
@@ -3655,28 +3691,6 @@
    "stop_derived": false,
    "exit": null,
    "qty": 0.033793,
-   "risk_usd": 10.0,
-   "R": null,
-   "pnl_usd": null,
-   "fees_usd": null,
-   "reason": null
-  },
-  {
-   "id": "clenow-paper:open:1",
-   "account": "clenow-paper",
-   "status": "open",
-   "strategy": "TF_CLENOW_XAUUSD_H1",
-   "symbol": "XAUUSD",
-   "tf": "1h",
-   "side": "VENDA",
-   "dir": -1,
-   "opened_at": "2026-12-29T15:00:00+00:00",
-   "closed_at": null,
-   "entry": 3540.56579,
-   "stop": 3517.644975,
-   "stop_derived": false,
-   "exit": null,
-   "qty": 0.223818,
    "risk_usd": 10.0,
    "R": null,
    "pnl_usd": null,
@@ -5598,5 +5612,5 @@
    "reason": "stop"
   }
  ],
- "generated_at": "2026-12-31T03:00:59+00:00"
+ "generated_at": "2026-12-31T04:15:58+00:00"
 }
